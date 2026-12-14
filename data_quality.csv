@@ -1,0 +1,10 @@
+issue_id,area,detail,status
+DQ-01,Alternate-language versions,"6 source credits (RK-044, 054, 070, 071, 095, 170) merged into 5 existing productions; 186 credits -> 180 productions.",resolved
+DQ-02,Sibling films,"Thappida Thala (Kannada) and Thappu Thalangal (Tamil), 1978, kept separate but linked via sibling_film_id.",resolved
+DQ-03,Unresolved parent,"Andamaina Anubhavam (RK-047) flagged as possible alternate version in v4; parent not identified, kept separate.",open
+DQ-04,Non-acting credit,Cinema Veeran (2017) is documentary narration; excluded from acting counts.,resolved
+DQ-05,Stale status,v4 listed Jailer 2 as a 2026 credit without release facts; now released 15 Oct 2026.,resolved
+DQ-06,Enrichment coverage,"Occupation/director/music/cast are filled only where known; others are marked Not established / blank, not guessed.",open
+DQ-07,Citations,No enrichment field is source-cited row by row except 2026 items. Cite against S1-S4 before publication.,open
+DQ-08,Missing credits,"Cameos, dubbed versions and uncredited roles may be absent from S1; cross-check S3 (RajiniFans, numbered list) and S4 (IMDb).",open
+DQ-09,Box office,Only Jailer 2 recorded. Other grosses vary widely by source; left empty rather than guessed.,open

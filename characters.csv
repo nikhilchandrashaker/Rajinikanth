@@ -1,0 +1,203 @@
+character_id,film_id,year,film_title,character_name,role_number,roles_in_film,occupation,occupation_category,alignment,role_type,occupation_confidence
+C001,F001,1975,Apoorva Raagangal,Pandiyan,1,1,Estranged husband (occupation not established),Not established,Supporting,Lead/supporting credit,not_established
+C002,F002,1976,Katha Sangama,Kondaji,1,1,Not established,Not established,Supporting,Supporting,not_established
+C003,F003,1976,Anthuleni Katha,Murthy,1,1,Not established,Not established,Supporting,Major supporting,not_established
+C004,F004,1976,Moondru Mudichu,Prasath,1,1,Wealthy playboy / heir,Business / Landed gentry,Villain,Supporting,high
+C005,F005,1976,Baalu Jenu,Vasu,1,1,Not established,Not established,Supporting,Supporting,not_established
+C006,F006,1977,Avargal,Ramanathan,1,1,Husband and antagonist (occupation not established),Not established,Villain,Antagonist/supporting,not_established
+C007,F007,1977,Kavikkuyil,Murugan,1,1,Not established,Not established,Supporting,Supporting,not_established
+C008,F008,1977,Raghupathi Raghavan Rajaram,Veeraiyan,1,1,Not established,Not established,Supporting,Supporting,not_established
+C009,F009,1977,Chilakamma Cheppindi,Ravi,1,1,Not established,Not established,Hero,Lead,not_established
+C010,F010,1977,Bhuvana Oru Kelvi Kuri,Sampath,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C011,F011,1977,Ondu Premada Kathe,Chairman of village panchayat,1,1,Village panchayat chairman,Village / Rural leader,Supporting,Supporting,high
+C012,F012,1977,16 Vayathinile,Parattai,1,1,Village bully / ruffian,Crime / Underworld,Villain,Antagonist,high
+C013,F013,1977,Sahodarara Savaal,Somashekhar,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C014,F014,1977,Aadu Puli Attam,Rajini,1,1,Not established,Not established,Supporting,Supporting,not_established
+C015,F015,1977,Gayathri,Rajarathnam,1,1,Not established,Not established,Villain,Antagonist,not_established
+C016,F016,1977,Kumkuma Rakshe,Murali,1,1,Not established,Not established,Supporting,Supporting,not_established
+C017,F017,1977,Aaru Pushpangal,Ravi,1,1,Not established,Not established,Supporting,Supporting,not_established
+C018,F018,1977,Tholireyi Gadichindi,Chitti Babu,1,1,Not established,Not established,Supporting,Supporting,not_established
+C019,F019,1977,Aame Katha,(character not listed),1,1,Not established,Not established,Cameo / guest,Guest appearance,not_established
+C020,F020,1977,Galate Samsara,Sundar,1,1,Not established,Not established,Supporting,Supporting,not_established
+C021,F021,1978,Shankar Salim Simon,Simon,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C022,F022,1978,Kiladi Kittu,Srikanth,1,1,Not established,Not established,Supporting,Supporting,not_established
+C023,F023,1978,Annadammula Savaal,Rangababu,1,1,Not established,Not established,Supporting,Supporting,not_established
+C024,F024,1978,Aayiram Jenmangal,Ramesh,1,1,Not established,Not established,Supporting,Supporting,not_established
+C025,F025,1978,Maathu Tappada Maga,Chandru,1,1,Not established,Not established,Supporting,Supporting,not_established
+C026,F026,1978,Mangudi Minor,Kumar,1,1,Not established,Not established,Hero,Lead,not_established
+C027,F027,1978,Bairavi,Mookaiah,1,1,Not established,Not established,Hero,Lead,not_established
+C028,F028,1978,Ilamai Oonjal Aadukirathu,Murali,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C029,F029,1978,Sadhurangam,Sundaresan,1,1,Not established,Not established,Hero,Lead,not_established
+C030,F030,1978,Vanakkatukuriya Kathaliye,Joe,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C031,F031,1978,Vayasu Pilichindi,Murali,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C032,F032,1978,Mullum Malarum,Kaali,1,1,Winch operator (rope-car),Worker / Labour,Hero,Lead,high
+C033,F033,1978,Iraivan Kodutha Varam,Rajinikanth,1,1,Not established,Not established,Supporting,Supporting,not_established
+C034,F034,1978,Thappida Thala,Devu,1,1,Not established,Not established,Hero,Lead,not_established
+C035,F035,1978,Thappu Thalangal,Devu,1,1,Not established,Not established,Hero,Lead,not_established
+C036,F036,1978,Aval Appadithan,Thyagu,1,1,Not established,Not established,Supporting,Supporting,not_established
+C037,F037,1978,Thai Meethu Sathiyam,Babu,1,1,Not established,Not established,Hero,Lead,not_established
+C038,F038,1978,En Kelvikku Enna Bathil,Saravana,1,1,Not established,Not established,Hero,Lead,not_established
+C039,F039,1978,Paavathin Sambalam,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C040,F040,1978,Justice Gopinath,Ravi,1,1,Not established,Not established,Supporting,Supporting,not_established
+C041,F041,1978,Priya,Ganesh,1,1,Not established,Not established,Hero,Lead,not_established
+C042,F042,1979,Kuppathu Raja,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C043,F043,1979,Iddaru Asadhyule,Bhaskar,1,1,Not established,Not established,Supporting,Supporting,not_established
+C044,F044,1979,Allaudinaum Arputha Vilakkum,Kamruddin,1,1,Arabian-nights fantasy character,Royal / Warrior,Hero,Lead/supporting,high
+C045,F045,1979,Ninaithale Inikkum,Deepak,1,1,Musician (band performer),Artist / Entertainer,Hero,Lead/supporting,high
+C046,F046,1979,Andamaina Anubhavam,Dilip,1,1,Not established,Not established,Hero,Lead/supporting,not_established
+C047,F047,1979,Thaayillamal Naan Illai,Bichwa Bakri,1,1,Not established,Not established,Cameo / guest,Guest appearance,not_established
+C048,F048,1979,Dharma Yuddham,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C049,F049,1979,Naan Vazhavaippen,Michael D'Souza,1,1,Not established,Not established,Hero,Lead,not_established
+C050,F050,1979,Tiger,Rashid,1,1,Not established,Not established,Supporting,Supporting,not_established
+C051,F051,1979,Aarilirunthu Arubathu Varai,Santhanam,1,1,Not established,Not established,Hero,Lead,not_established
+C052,F052,1979,Annai Oru Aalayam,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C053,F053,1980,Billa,David Billa,1,2,Smuggler / international crime boss,Crime / Underworld,Antihero,Dual role,high
+C054,F053,1980,Billa,Rajappa,2,2,Working-class lookalike enlisted by police,Police / Law,Antihero,Dual role,high
+C055,F054,1980,Natchathiram,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C056,F055,1980,Ram Robert Rahim,Inspector Ram,1,1,Police officer (rank in character name),Police / Law,Hero,Lead,high_from_character_name
+C057,F056,1980,Anbukku Naan Adimai,Gopinath,1,1,Not established,Not established,Hero,Lead,not_established
+C058,F057,1980,Kaali,Kaali,1,1,Not established,Not established,Hero,Lead,not_established
+C059,F058,1980,Mayadari Krishnudu,Krishnudu,1,1,Not established,Not established,Hero,Lead,not_established
+C060,F059,1980,Naan Potta Savaal,Ramu / Shiva,1,1,Not established,Not established,Hero,Dual identity,not_established
+C061,F060,1980,Johnny,Johnny,1,2,Barber,Service / Driver,Hero,Dual role,medium
+C062,F060,1980,Johnny,Vidyasagar,2,2,Not established,Not established,Hero,Dual role,not_established
+C063,F061,1980,Ellam Un Kairasi,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C064,F062,1980,Polladhavan,Manohar,1,1,Not established,Not established,Hero,Lead,not_established
+C065,F063,1980,Murattu Kaalai,Kaalaiyan,1,1,Village bull-tamer,Village / Rural leader,Hero,Lead,high
+C066,F064,1981,Thee,Rajashekar,1,1,Not established,Not established,Hero,Lead,not_established
+C067,F065,1981,Kazhugu,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C068,F066,1981,Thillu Mullu,Chandran / Indiran,1,1,Office employee posing under a second identity,Worker / Labour,Hero,Dual identity,high
+C069,F067,1981,Garjanai,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C070,F068,1981,Netrikkan,Chakravarthi,1,2,Wealthy businessman and womanizer,Business / Landed gentry,Antihero,Dual role,high
+C071,F068,1981,Netrikkan,Santhosh,2,2,Son (profession not established),Not established,Antihero,Dual role,not_established
+C072,F069,1981,Ranuva Veeran,Raghu,1,1,Not established,Not established,Hero,Lead,not_established
+C073,F070,1982,Pokkiri Raja,Ramesh,1,2,Not established,Not established,Hero,Dual role,not_established
+C074,F070,1982,Pokkiri Raja,Raja,2,2,Not established,Not established,Hero,Dual role,not_established
+C075,F071,1982,Thanikattu Raja,Suryaprakash,1,1,Not established,Not established,Hero,Lead,not_established
+C076,F072,1982,Ranga,Ranganathan,1,1,Not established,Not established,Hero,Lead,not_established
+C077,F073,1982,Pudukavithai,Anand,1,1,Not established,Not established,Hero,Lead,not_established
+C078,F074,1982,"Nandri, Meendum Varuga",Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C079,F075,1982,Enkeyo Ketta Kural,Kumaran,1,1,Not established,Not established,Hero,Lead,not_established
+C080,F076,1982,Moondru Mugam,Alex Pandian,1,3,Police superintendent,Police / Law,Hero,Triple role,high
+C081,F076,1982,Moondru Mugam,Arun,2,3,Not established,Not established,Hero,Triple role,not_established
+C082,F076,1982,Moondru Mugam,John,3,3,Not established,Not established,Hero,Triple role,not_established
+C083,F077,1982,Agni Sakshi,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C084,F078,1983,Paayum Puli,Bharani,1,1,Not established,Not established,Hero,Lead,not_established
+C085,F079,1983,Uruvangal Maralam,Himself / Raghavendrar,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C086,F080,1983,Thudikkum Karangal,Gopi,1,1,Not established,Not established,Hero,Lead,not_established
+C087,F081,1983,Andhaa Kaanoon,Vijay Kumar Singh,1,1,Police officer,Police / Law,Hero,Lead,high
+C088,F082,1983,Thai Veedu,Raju,1,1,Not established,Not established,Hero,Lead,not_established
+C089,F083,1983,Sivappu Sooriyan,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C090,F084,1983,Jeet Hamaari,Raju,1,1,Not established,Not established,Hero,Lead,not_established
+C091,F085,1983,Adutha Varisu,Kannan,1,1,Not established,Not established,Hero,Lead,not_established
+C092,F086,1983,Thanga Magan,Arun,1,1,Not established,Not established,Hero,Lead,not_established
+C093,F087,1984,Meri Adalat,Inspector Ashok,1,1,Police inspector,Police / Law,Hero,Lead,high
+C094,F088,1984,Naan Mahan Alla,Vishwanath,1,1,Not established,Not established,Hero,Lead,not_established
+C095,F089,1984,Thambikku Entha Ooru,Balu,1,1,Not established,Not established,Hero,Lead,not_established
+C096,F090,1984,Kai Kodukkum Kai,Kaalimuthu,1,1,Not established,Not established,Hero,Lead,not_established
+C097,F091,1984,Anbulla Rajinikanth,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C098,F092,1984,Gangvaa,Gangvaa,1,1,Not established,Not established,Hero,Lead,not_established
+C099,F093,1984,Nallavanukku Nallavan,Manikkam,1,1,Not established,Not established,Hero,Lead,not_established
+C100,F094,1984,John Jani Janardhan,John Mendez,1,3,Not established,Not established,Hero,Triple role,not_established
+C101,F094,1984,John Jani Janardhan,Janardhan Gupta,2,3,Not established,Not established,Hero,Triple role,not_established
+C102,F094,1984,John Jani Janardhan,Jani,3,3,Not established,Not established,Hero,Triple role,not_established
+C103,F095,1985,Nyayam Meere Cheppali,Aathmaram,1,1,Not established,Not established,Cameo / guest,Guest appearance,not_established
+C104,F096,1985,Naan Sigappu Manithan,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C105,F097,1985,Mahaguru,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C106,F098,1985,Un Kannil Neer Vazhinthal,Ravi,1,1,Not established,Not established,Hero,Lead,not_established
+C107,F099,1985,Wafadaar,Ranga,1,1,Not established,Not established,Hero,Lead,not_established
+C108,F100,1985,Sri Raghavendrar,Sri Raghavendra,1,1,Hindu saint / spiritual leader (Raghavendra Swami),Spiritual / Mythic,Hero,Lead,high
+C109,F101,1985,Geraftaar,Inspector Hussain,1,1,Police inspector,Police / Law,Cameo / guest,Cameo,high
+C110,F102,1985,Yaar?,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C111,F103,1985,Bewafai,Ranveer,1,1,Not established,Not established,Hero,Lead,not_established
+C112,F104,1985,Padikkadavan,Rajendran,1,1,Not established,Not established,Hero,Lead,not_established
+C113,F105,1986,Mr. Bharath,Bharath,1,1,Not established,Not established,Hero,Lead,not_established
+C114,F106,1986,Naan Adimai Illai,Vijay,1,1,Not established,Not established,Hero,Lead,not_established
+C115,F107,1986,Jeevana Poratam,Ravi,1,1,Not established,Not established,Hero,Lead,not_established
+C116,F108,1986,Viduthalai,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C117,F109,1986,Bhagwaan Dada,Bhagwan Dada,1,1,Not established,Not established,Supporting,Supporting,not_established
+C118,F110,1986,Kodai Mazhai,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C119,F111,1986,Asli Naqli,Birju Ustad,1,1,Not established,Not established,Hero,Lead,not_established
+C120,F112,1986,Dosti Dushmani,Ranjeet,1,1,Not established,Not established,Hero,Lead,not_established
+C121,F113,1986,Maaveeran,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C122,F114,1987,Daku Hasina,Mangal Singh,1,1,Not established,Not established,Cameo / guest,Cameo,not_established
+C123,F115,1987,Velaikaran,Raghupathi,1,1,Servant / domestic worker,Service / Driver,Hero,Lead,medium
+C124,F116,1987,Insaaf Kaun Karega,Vikram Singh,1,1,Not established,Not established,Hero,Lead,not_established
+C125,F117,1987,Oorkavalan,Kangeyan,1,1,Village watchman,Village / Rural leader,Hero,Lead,medium
+C126,F118,1987,Manithan,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C127,F119,1987,Manathil Urudhi Vendum,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C128,F120,1987,Uttar Dakshin,Shankaran,1,1,Not established,Not established,Hero,Lead,not_established
+C129,F121,1988,Tamacha,Vikram Pratap Singh,1,1,Not established,Not established,Hero,Lead,not_established
+C130,F122,1988,Guru Sishyan,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C131,F123,1988,Dharmathin Thalaivan,Balasubramanian,1,2,Not established,Not established,Hero,Dual role,not_established
+C132,F123,1988,Dharmathin Thalaivan,Shankar,2,2,Not established,Not established,Hero,Dual role,not_established
+C133,F124,1988,Bloodstone,Shyam Sabu,1,1,Taxi driver / guide,Service / Driver,Hero,Lead/supporting,medium
+C134,F125,1988,Kodi Parakkuthu,DCP Erode Shivagiri,1,1,Police officer (rank in character name),Police / Law,Hero,Lead,high_from_character_name
+C135,F126,1989,Rajadhi Raja,Rajashekar,1,2,Not established,Not established,Hero,Dual role,not_established
+C136,F126,1989,Rajadhi Raja,Chinnarasu,2,2,Not established,Not established,Hero,Dual role,not_established
+C137,F127,1989,Gair Kanooni,Adam Khan,1,2,Not established,Not established,Cameo / guest,Cameo,not_established
+C138,F127,1989,Gair Kanooni,Azam Khan,2,2,Not established,Not established,Cameo / guest,Cameo,not_established
+C139,F128,1989,Siva,Siva,1,1,Not established,Not established,Hero,Lead,not_established
+C140,F129,1989,Raja Chinna Roja,Raja,1,1,Not established,Not established,Hero,Lead,not_established
+C141,F130,1989,Mappillai,Aarumugam,1,1,Not established,Not established,Hero,Lead,not_established
+C142,F131,1989,Bhrashtachar,Abdul Sattar,1,1,Not established,Not established,Cameo / guest,Cameo,not_established
+C143,F132,1989,ChaalBaaz,Jaggu,1,1,Not established,Not established,Supporting,Supporting,not_established
+C144,F133,1990,Panakkaran,Muthu,1,1,Not established,Not established,Hero,Lead,not_established
+C145,F134,1990,Periya Idathu Pillai,Himself,1,1,Film actor (appears as himself),Self / Guest,Cameo / guest,Guest appearance,high_from_character_name
+C146,F135,1990,Athisaya Piravi,Kaalai,1,2,Not established,Not established,Hero,Dual role,not_established
+C147,F135,1990,Athisaya Piravi,Balu,2,2,Not established,Not established,Hero,Dual role,not_established
+C148,F136,1991,Dharma Durai,Dharma Durai,1,1,Not established,Not established,Hero,Lead,not_established
+C149,F137,1991,Hum,Kumar Malhotra,1,1,Not established,Not established,Supporting,Lead/supporting,not_established
+C150,F138,1991,Farishtay,Arjun Thange,1,1,Not established,Not established,Supporting,Supporting,not_established
+C151,F139,1991,Khoon Ka Karz,Kishan,1,1,Not established,Not established,Supporting,Supporting,not_established
+C152,F140,1991,Phool Bane Angaray,Ranjeet Singh,1,1,Not established,Not established,Supporting,Supporting,not_established
+C153,F141,1991,Nattukku Oru Nallavan,Subhash,1,1,Not established,Not established,Hero,Lead,not_established
+C154,F142,1991,Shanti Kranti,(character not listed),1,1,Not established,Not established,Hero,Lead,not_established
+C155,F143,1991,Thalapathi,Surya,1,1,Slum-raised gang enforcer,Crime / Underworld,Hero,Lead,high
+C156,F144,1992,Mannan,Krishnan,1,1,Not established,Not established,Hero,Lead,not_established
+C157,F145,1992,Tyagi,Shankar G. Dayal,1,1,Not established,Not established,Hero,Lead,not_established
+C158,F146,1992,Annaamalai,Annamalai,1,1,Milkman turned businessman,Business / Landed gentry,Hero,Lead,high
+C159,F147,1992,Pandian,Pandian IPS,1,1,Police officer (IPS),Police / Law,Hero,Lead,medium
+C160,F148,1993,Insaniyat Ke Devta,Anwar,1,1,Not established,Not established,Supporting,Supporting,not_established
+C161,F149,1993,Yejaman,Kanthavelu Vanavarayan,1,1,Village zamindar / landlord,Village / Rural leader,Hero,Lead,high
+C162,F150,1993,Uzhaippali,Thamizharasan,1,1,Worker / labourer,Worker / Labour,Hero,Lead,medium
+C163,F151,1993,Valli,Veeraiyan,1,1,Not established,Not established,Cameo / guest,Extended cameo,not_established
+C164,F152,1994,Veera,Muthuveerappan,1,1,Not established,Not established,Hero,Lead,not_established
+C165,F153,1995,Baashha,Manikkam / Manik Baashha,1,1,Auto-rickshaw driver / underworld don,Service / Driver,Hero,Lead,high
+C166,F154,1995,Pedarayudu,Paparayudu,1,1,Not established,Not established,Supporting,Supporting,not_established
+C167,F155,1995,Aatank Hi Aatank,Munna,1,1,Not established,Not established,Hero,Lead,not_established
+C168,F156,1995,Muthu,Muthu,1,2,Estate manager / servant,Service / Driver,Hero,Dual role,medium
+C169,F156,1995,Muthu,Zamindar,2,2,Zamindar (landowner),Business / Landed gentry,Hero,Dual role,medium
+C170,F157,1995,Bhagya Debata,Singer,1,1,Singer (guest appearance),Artist / Entertainer,Cameo / guest,Guest appearance,high_from_character_name
+C171,F158,1997,Arunachalam,Arunachalam,1,2,Heir who must spend a fortune,Business / Landed gentry,Hero,Dual role,high
+C172,F158,1997,Arunachalam,Vedachalam,2,2,Wealthy patriarch,Business / Landed gentry,Hero,Dual role,high
+C173,F159,1999,Padayappa,Aarupadayappan,1,1,Village leader / landed family heir,Village / Rural leader,Hero,Lead,high
+C174,F160,2000,Bulandi,Ghajraj Thakur,1,1,Not established,Not established,Supporting,Supporting,not_established
+C175,F161,2002,Baba,Baba,1,2,Spiritual seeker,Spiritual / Mythic,Hero,Lead,high
+C176,F161,2002,Baba,Mahavatar Babaji (voice),2,2,Divine voice (Mahavatar Babaji),Spiritual / Mythic,Hero,Lead,high
+C177,F162,2005,Chandramukhi,Dr. Saravanan,1,2,Psychiatrist,Professional,Hero,Dual role,high
+C178,F162,2005,Chandramukhi,Vettaiyan Raja,2,2,King (Vettaiyan Raja),Royal / Warrior,Hero,Dual role,high
+C179,F163,2007,Sivaji: The Boss,Sivaji Arumugam,1,1,Software systems architect / philanthropist,Professional,Hero,Lead,high
+C180,F164,2008,Kuselan,Ashok Kumar,1,1,Film superstar (extended cameo),Artist / Entertainer,Cameo / guest,Extended cameo,high
+C181,F165,2010,Enthiran,Vaseegaran,1,2,Roboticist / scientist,Scientist / Technology,Hero,Dual role,high
+C182,F165,2010,Enthiran,Chitti,2,2,Humanoid robot,Scientist / Technology,Hero,Dual role,high
+C183,F166,2011,Ra.One,Chitti,1,1,Humanoid robot (CGI cameo),Scientist / Technology,Cameo / guest,Cameo / CGI,high
+C184,F167,2014,Kochadaiiyaan,Kochadaiiyaan,1,3,Warrior / commander,Royal / Warrior,Hero,Triple role,high
+C185,F167,2014,Kochadaiiyaan,Ranadheeran,2,3,King,Royal / Warrior,Hero,Triple role,high
+C186,F167,2014,Kochadaiiyaan,Senadheeran,3,3,Warrior prince,Royal / Warrior,Hero,Triple role,high
+C187,F168,2014,Lingaa,K. Lingeswaran,1,2,Petty thief / con man,Crime / Underworld,Hero,Dual role,high
+C188,F168,2014,Lingaa,Raja Lingeswaran,2,2,"Maharaja (ex-Collector), 1939",Royal / Warrior,Hero,Dual role,high
+C189,F169,2016,Kabali,Kabaliswaran,1,1,Former gangster turned Tamil community leader (Malaysia),Crime / Underworld,Hero,Lead,high
+C190,F170,2017,Cinema Veeran,Narrator,1,1,Narrator,Self / Guest,Cameo / guest,Narration,high
+C191,F171,2018,Kaala,Karikaalan Vengaiyan,1,1,Dharavi slum community leader,Village / Rural leader,Hero,Lead,high
+C192,F172,2018,2.0,Vaseegaran,1,3,Roboticist / scientist,Scientist / Technology,Hero,Multiple roles,high
+C193,F172,2018,2.0,Chitti,2,3,Humanoid robot,Scientist / Technology,Hero,Multiple roles,high
+C194,F172,2018,2.0,Kutti,3,3,Mini-robot,Scientist / Technology,Hero,Multiple roles,high
+C195,F173,2019,Petta,Petta Velan / Kaali,1,1,Hostel warden (Petta Velan) / former gangster (Kaali),Professional,Hero,Dual identity,high
+C196,F174,2020,Darbar,Aaditya Arunachalam IPS,1,1,Mumbai police commissioner (IPS),Police / Law,Hero,Lead,high
+C197,F175,2021,Annaatthe,Kaalaiyan,1,1,Village panchayat president,Village / Rural leader,Hero,Lead,medium
+C198,F176,2023,Jailer,Muthuvel Pandian / Tiger,1,1,Retired jail superintendent ('Tiger'),Police / Law,Hero,Lead,high
+C199,F177,2024,Lal Salaam,D. G. Mohideen,1,1,Businessman / community leader (Mumbai),Business / Landed gentry,Cameo / guest,Extended cameo,medium
+C200,F178,2024,Vettaiyan,SP V. Athiyan IPS,1,1,"Police superintendent, encounter specialist (IPS)",Police / Law,Hero,Lead,high
+C201,F179,2025,Coolie,Devaraj / Deva,1,1,Labour-union leader / former smuggler (per v4 note,Worker / Labour,Hero,Lead,medium
+C202,F180,2026,Jailer 2,Tiger Muthuvel Pandian,1,1,"Retired jailer, back in action (reported undercover)",Police / Law,Hero,Lead,high

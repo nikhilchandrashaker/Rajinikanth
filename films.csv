@@ -1,0 +1,181 @@
+film_id,year,title,language,language_versions,alt_titles,director,music_director,genre,rajini_role_type,rajini_alignment,phase,format,sibling_film_id,source_credit_ids,enrichment_confidence,release_status,notes,verification_status
+F001,1975,Apoorva Raagangal,Tamil,Tamil,,K. Balachander,M. S. Viswanathan,Drama,Lead/supporting credit,Supporting,1 Apprentice (1975-77),Feature,,RK-001,high,Released,,enriched_from_recall_needs_citation
+F002,1976,Katha Sangama,Kannada,Kannada,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-002,not_enriched,Released,,listing_only
+F003,1976,Anthuleni Katha,Telugu,Telugu,,,,,Major supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-003,not_enriched,Released,,listing_only
+F004,1976,Moondru Mudichu,Tamil,Tamil,,K. Balachander,M. S. Viswanathan,Drama,Supporting,Villain,1 Apprentice (1975-77),Feature,,RK-004,high,Released,,enriched_from_recall_needs_citation
+F005,1976,Baalu Jenu,Kannada,Kannada,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-005,not_enriched,Released,,listing_only
+F006,1977,Avargal,Tamil,Tamil,,K. Balachander,M. S. Viswanathan,Drama,Antagonist/supporting,Villain,1 Apprentice (1975-77),Feature,,RK-006,high,Released,,enriched_from_recall_needs_citation
+F007,1977,Kavikkuyil,Tamil,Tamil,,Devaraj-Mohan,Ilaiyaraaja,Drama,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-007,medium,Released,,enriched_low_confidence
+F008,1977,Raghupathi Raghavan Rajaram,Tamil,Tamil,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-008,not_enriched,Released,,listing_only
+F009,1977,Chilakamma Cheppindi,Telugu,Telugu,,,,,Lead,Hero,1 Apprentice (1975-77),Feature,,RK-009,not_enriched,Released,,listing_only
+F010,1977,Bhuvana Oru Kelvi Kuri,Tamil,Tamil,,,,,Lead/supporting,Hero,1 Apprentice (1975-77),Feature,,RK-010,not_enriched,Released,,listing_only
+F011,1977,Ondu Premada Kathe,Kannada,Kannada,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-011,high,Released,,enriched_from_recall_needs_citation
+F012,1977,16 Vayathinile,Tamil,Tamil,,Bharathiraja,Ilaiyaraaja,Drama,Antagonist,Villain,1 Apprentice (1975-77),Feature,,RK-012,high,Released,,enriched_from_recall_needs_citation
+F013,1977,Sahodarara Savaal,Kannada,Kannada,,,,,Lead/supporting,Hero,1 Apprentice (1975-77),Feature,,RK-013,not_enriched,Released,,listing_only
+F014,1977,Aadu Puli Attam,Tamil,Tamil,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-014,not_enriched,Released,,listing_only
+F015,1977,Gayathri,Tamil,Tamil,,,,,Antagonist,Villain,1 Apprentice (1975-77),Feature,,RK-015,not_enriched,Released,,listing_only
+F016,1977,Kumkuma Rakshe,Kannada,Kannada,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-016,not_enriched,Released,,listing_only
+F017,1977,Aaru Pushpangal,Tamil,Tamil,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-017,not_enriched,Released,,listing_only
+F018,1977,Tholireyi Gadichindi,Telugu,Telugu,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-018,not_enriched,Released,,listing_only
+F019,1977,Aame Katha,Telugu,Telugu,,,,,Guest appearance,Cameo / guest,1 Apprentice (1975-77),Feature,,RK-019,not_enriched,Released,,listing_only
+F020,1977,Galate Samsara,Kannada,Kannada,,,,,Supporting,Supporting,1 Apprentice (1975-77),Feature,,RK-020,not_enriched,Released,,listing_only
+F021,1978,Shankar Salim Simon,Tamil,Tamil,,,,,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-021,not_enriched,Released,,listing_only
+F022,1978,Kiladi Kittu,Kannada,Kannada,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-022,not_enriched,Released,,listing_only
+F023,1978,Annadammula Savaal,Telugu,Telugu,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-023,not_enriched,Released,,listing_only
+F024,1978,Aayiram Jenmangal,Tamil,Tamil,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-024,not_enriched,Released,,listing_only
+F025,1978,Maathu Tappada Maga,Kannada,Kannada,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-025,not_enriched,Released,,listing_only
+F026,1978,Mangudi Minor,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-026,not_enriched,Released,,listing_only
+F027,1978,Bairavi,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-027,not_enriched,Released,,listing_only
+F028,1978,Ilamai Oonjal Aadukirathu,Tamil,Tamil,,,,,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-028,not_enriched,Released,,listing_only
+F029,1978,Sadhurangam,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-029,not_enriched,Released,,listing_only
+F030,1978,Vanakkatukuriya Kathaliye,Tamil,Tamil,,,,,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-030,not_enriched,Released,,listing_only
+F031,1978,Vayasu Pilichindi,Telugu,Telugu,,,,,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-031,not_enriched,Released,,listing_only
+F032,1978,Mullum Malarum,Tamil,Tamil,,J. Mahendran,Ilaiyaraaja,Drama,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-032,high,Released,,enriched_from_recall_needs_citation
+F033,1978,Iraivan Kodutha Varam,Tamil,Tamil,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-033,not_enriched,Released,,listing_only
+F034,1978,Thappida Thala,Kannada,Kannada,,K. Balachander,M. S. Viswanathan,Drama,Lead,Hero,2 Rise to stardom (1978-82),Feature,RK-035,RK-034,high,Released,,enriched_from_recall_needs_citation
+F035,1978,Thappu Thalangal,Tamil,Tamil,,K. Balachander,M. S. Viswanathan,Drama,Lead,Hero,2 Rise to stardom (1978-82),Feature,RK-034,RK-035,high,Released,,enriched_from_recall_needs_citation
+F036,1978,Aval Appadithan,Tamil,Tamil,,C. V. Rajendran,Ilaiyaraaja,Drama,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-036,medium,Released,,enriched_low_confidence
+F037,1978,Thai Meethu Sathiyam,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-037,not_enriched,Released,,listing_only
+F038,1978,En Kelvikku Enna Bathil,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-038,not_enriched,Released,,listing_only
+F039,1978,Paavathin Sambalam,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,2 Rise to stardom (1978-82),Feature,,RK-039,not_enriched,Released,,listing_only
+F040,1978,Justice Gopinath,Tamil,Tamil,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-040,not_enriched,Released,,listing_only
+F041,1978,Priya,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-041,not_enriched,Released,,listing_only
+F042,1979,Kuppathu Raja,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-042,not_enriched,Released,,listing_only
+F043,1979,Iddaru Asadhyule,Telugu,Telugu,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-043,not_enriched,Released,,listing_only
+F044,1979,Allaudinaum Arputha Vilakkum,Tamil,Tamil; Malayalam,Allauddinum Albhutha Vilakkum,I. V. Sasi,Ilaiyaraaja,Fantasy,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-045; RK-044,medium,Released,Potential alternate language/version; deduplicate at production level,enriched_low_confidence
+F045,1979,Ninaithale Inikkum,Tamil,Tamil,,K. Balachander,M. S. Viswanathan,Musical drama,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-046,high,Released,,enriched_from_recall_needs_citation
+F046,1979,Andamaina Anubhavam,Telugu,Telugu,,,,,Lead/supporting,Hero,2 Rise to stardom (1978-82),Feature,,RK-047,not_enriched,Released,Potential alternate language/version; deduplicate at production level,listing_only
+F047,1979,Thaayillamal Naan Illai,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,2 Rise to stardom (1978-82),Feature,,RK-048,not_enriched,Released,,listing_only
+F048,1979,Dharma Yuddham,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-049,not_enriched,Released,,listing_only
+F049,1979,Naan Vazhavaippen,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-050,not_enriched,Released,,listing_only
+F050,1979,Tiger,Telugu,Telugu,,,,,Supporting,Supporting,2 Rise to stardom (1978-82),Feature,,RK-051,not_enriched,Released,,listing_only
+F051,1979,Aarilirunthu Arubathu Varai,Tamil,Tamil,,S. P. Muthuraman,M. S. Viswanathan,Drama,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-052,high,Released,,enriched_from_recall_needs_citation
+F052,1979,Annai Oru Aalayam,Tamil,Tamil; Telugu,Amma Evarikkaina Amma,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-053; RK-054,not_enriched,Released,,listing_only
+F053,1980,Billa,Tamil,Tamil,,R. Krishnamoorthy,M. S. Viswanathan,Crime thriller,Dual role,Antihero,2 Rise to stardom (1978-82),Feature,,RK-055,medium,Released,,enriched_low_confidence
+F054,1980,Natchathiram,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,2 Rise to stardom (1978-82),Feature,,RK-056,not_enriched,Released,,listing_only
+F055,1980,Ram Robert Rahim,Telugu,Telugu,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-057,not_enriched,Released,,listing_only
+F056,1980,Anbukku Naan Adimai,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-058,not_enriched,Released,,listing_only
+F057,1980,Kaali,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-059,not_enriched,Released,Potential alternate language/version; deduplicate at production level,listing_only
+F058,1980,Mayadari Krishnudu,Telugu,Telugu,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-060,not_enriched,Released,,listing_only
+F059,1980,Naan Potta Savaal,Tamil,Tamil; Telugu,Idhe Naa Savaal,,,,Dual identity,Hero,2 Rise to stardom (1978-82),Feature,,RK-061; RK-095,not_enriched,Released,,listing_only
+F060,1980,Johnny,Tamil,Tamil,,J. Mahendran,Ilaiyaraaja,Crime / drama,Dual role,Hero,2 Rise to stardom (1978-82),Feature,,RK-062,medium,Released,,enriched_low_confidence
+F061,1980,Ellam Un Kairasi,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-063,not_enriched,Released,,listing_only
+F062,1980,Polladhavan,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-064,not_enriched,Released,,listing_only
+F063,1980,Murattu Kaalai,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Action,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-065,high,Released,,enriched_from_recall_needs_citation
+F064,1981,Thee,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-066,not_enriched,Released,,listing_only
+F065,1981,Kazhugu,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-067,not_enriched,Released,,listing_only
+F066,1981,Thillu Mullu,Tamil,Tamil,,K. Balachander,M. S. Viswanathan,Comedy,Dual identity,Hero,2 Rise to stardom (1978-82),Feature,,RK-068,high,Released,,enriched_from_recall_needs_citation
+F067,1981,Garjanai,Tamil,Tamil; Malayalam; Kannada,Garjanam; Garjane,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-069; RK-070; RK-071,not_enriched,Released,Potential alternate language/version; deduplicate at production level,listing_only
+F068,1981,Netrikkan,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Drama,Dual role,Antihero,2 Rise to stardom (1978-82),Feature,,RK-072,medium,Released,,enriched_low_confidence
+F069,1981,Ranuva Veeran,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-073,not_enriched,Released,,listing_only
+F070,1982,Pokkiri Raja,Tamil,Tamil,,,,,Dual role,Hero,2 Rise to stardom (1978-82),Feature,,RK-074,not_enriched,Released,,listing_only
+F071,1982,Thanikattu Raja,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-075,not_enriched,Released,,listing_only
+F072,1982,Ranga,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-076,not_enriched,Released,,listing_only
+F073,1982,Pudukavithai,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-077,not_enriched,Released,,listing_only
+F074,1982,"Nandri, Meendum Varuga",Tamil,Tamil,,,,,Guest appearance,Cameo / guest,2 Rise to stardom (1978-82),Feature,,RK-078,not_enriched,Released,,listing_only
+F075,1982,Enkeyo Ketta Kural,Tamil,Tamil,,,,,Lead,Hero,2 Rise to stardom (1978-82),Feature,,RK-079,not_enriched,Released,,listing_only
+F076,1982,Moondru Mugam,Tamil,Tamil,,P. Jagannath,Chandrabose,Action,Triple role,Hero,2 Rise to stardom (1978-82),Feature,,RK-080,medium,Released,,enriched_low_confidence
+F077,1982,Agni Sakshi,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,2 Rise to stardom (1978-82),Feature,,RK-081,not_enriched,Released,,listing_only
+F078,1983,Paayum Puli,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-082,not_enriched,Released,,listing_only
+F079,1983,Uruvangal Maralam,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-083,not_enriched,Released,,listing_only
+F080,1983,Thudikkum Karangal,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-084,not_enriched,Released,,listing_only
+F081,1983,Andhaa Kaanoon,Hindi,Hindi,,T. Rama Rao,Laxmikant-Pyarelal,Action,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-085,medium,Released,,enriched_low_confidence
+F082,1983,Thai Veedu,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-086,not_enriched,Released,,listing_only
+F083,1983,Sivappu Sooriyan,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-087,not_enriched,Released,,listing_only
+F084,1983,Jeet Hamaari,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-088,not_enriched,Released,,listing_only
+F085,1983,Adutha Varisu,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-089,not_enriched,Released,,listing_only
+F086,1983,Thanga Magan,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-090,not_enriched,Released,,listing_only
+F087,1984,Meri Adalat,Hindi,Hindi,,,,Action,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-091,high,Released,,enriched_from_recall_needs_citation
+F088,1984,Naan Mahan Alla,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-092,not_enriched,Released,,listing_only
+F089,1984,Thambikku Entha Ooru,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-093,not_enriched,Released,,listing_only
+F090,1984,Kai Kodukkum Kai,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-094,not_enriched,Released,,listing_only
+F091,1984,Anbulla Rajinikanth,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-096,not_enriched,Released,,listing_only
+F092,1984,Gangvaa,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-097,not_enriched,Released,,listing_only
+F093,1984,Nallavanukku Nallavan,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Drama,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-098,high,Released,,enriched_from_recall_needs_citation
+F094,1984,John Jani Janardhan,Hindi,Hindi,,,,,Triple role,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-099,not_enriched,Released,,listing_only
+F095,1985,Nyayam Meere Cheppali,Telugu,Telugu,,,,,Guest appearance,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-100,not_enriched,Released,,listing_only
+F096,1985,Naan Sigappu Manithan,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-101,not_enriched,Released,,listing_only
+F097,1985,Mahaguru,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-102,not_enriched,Released,,listing_only
+F098,1985,Un Kannil Neer Vazhinthal,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-103,not_enriched,Released,,listing_only
+F099,1985,Wafadaar,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-104,not_enriched,Released,,listing_only
+F100,1985,Sri Raghavendrar,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Devotional,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-105,high,Released,,enriched_from_recall_needs_citation
+F101,1985,Geraftaar,Hindi,Hindi,,Prayag Raj,Laxmikant-Pyarelal,Action,Cameo,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-106,medium,Released,,enriched_low_confidence
+F102,1985,Yaar?,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-107,not_enriched,Released,,listing_only
+F103,1985,Bewafai,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-108,not_enriched,Released,,listing_only
+F104,1985,Padikkadavan,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-109,not_enriched,Released,,listing_only
+F105,1986,Mr. Bharath,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-110,not_enriched,Released,,listing_only
+F106,1986,Naan Adimai Illai,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-111,not_enriched,Released,,listing_only
+F107,1986,Jeevana Poratam,Telugu,Telugu,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-112,not_enriched,Released,,listing_only
+F108,1986,Viduthalai,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-113,not_enriched,Released,,listing_only
+F109,1986,Bhagwaan Dada,Hindi,Hindi,,J. Om Prakash,Rajesh Roshan,Drama,Supporting,Supporting,3 Pan-Indian crossover (1983-89),Feature,,RK-114,medium,Released,,enriched_low_confidence
+F110,1986,Kodai Mazhai,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-115,not_enriched,Released,,listing_only
+F111,1986,Asli Naqli,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-116,not_enriched,Released,,listing_only
+F112,1986,Dosti Dushmani,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-117,not_enriched,Released,,listing_only
+F113,1986,Maaveeran,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-118,not_enriched,Released,,listing_only
+F114,1987,Daku Hasina,Hindi,Hindi,,,,,Cameo,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-119,not_enriched,Released,,listing_only
+F115,1987,Velaikaran,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Drama,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-120,medium,Released,,enriched_low_confidence
+F116,1987,Insaaf Kaun Karega,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-121,not_enriched,Released,,listing_only
+F117,1987,Oorkavalan,Tamil,Tamil,,Manobala,Ilaiyaraaja,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-122,medium,Released,,enriched_low_confidence
+F118,1987,Manithan,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-123,not_enriched,Released,,listing_only
+F119,1987,Manathil Urudhi Vendum,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-124,not_enriched,Released,,listing_only
+F120,1987,Uttar Dakshin,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-125,not_enriched,Released,,listing_only
+F121,1988,Tamacha,Hindi,Hindi,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-126,not_enriched,Released,,listing_only
+F122,1988,Guru Sishyan,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-127,not_enriched,Released,,listing_only
+F123,1988,Dharmathin Thalaivan,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Action,Dual role,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-128,medium,Released,,enriched_low_confidence
+F124,1988,Bloodstone,English,English,,Dwight H. Little,Laxmikant-Pyarelal,Adventure,Lead/supporting,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-129,medium,Released,,enriched_low_confidence
+F125,1988,Kodi Parakkuthu,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-130,not_enriched,Released,,listing_only
+F126,1989,Rajadhi Raja,Tamil,Tamil,,,,,Dual role,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-131,not_enriched,Released,,listing_only
+F127,1989,Gair Kanooni,Hindi,Hindi,,,,,Cameo,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-132,not_enriched,Released,,listing_only
+F128,1989,Siva,Tamil,Tamil,,Amirtham,Ilaiyaraaja,Action,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-133,high,Released,,enriched_from_recall_needs_citation
+F129,1989,Raja Chinna Roja,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-134,not_enriched,Released,,listing_only
+F130,1989,Mappillai,Tamil,Tamil,,,,,Lead,Hero,3 Pan-Indian crossover (1983-89),Feature,,RK-135,not_enriched,Released,,listing_only
+F131,1989,Bhrashtachar,Hindi,Hindi,,,,,Cameo,Cameo / guest,3 Pan-Indian crossover (1983-89),Feature,,RK-136,not_enriched,Released,,listing_only
+F132,1989,ChaalBaaz,Hindi,Hindi,,,,,Supporting,Supporting,3 Pan-Indian crossover (1983-89),Feature,,RK-137,not_enriched,Released,,listing_only
+F133,1990,Panakkaran,Tamil,Tamil,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-138,not_enriched,Released,,listing_only
+F134,1990,Periya Idathu Pillai,Tamil,Tamil,,,,,Guest appearance,Cameo / guest,4 Mass-hero peak (1990-99),Feature,,RK-139,not_enriched,Released,,listing_only
+F135,1990,Athisaya Piravi,Tamil,Tamil,,,,,Dual role,Hero,4 Mass-hero peak (1990-99),Feature,,RK-140,not_enriched,Released,,listing_only
+F136,1991,Dharma Durai,Tamil,Tamil,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-141,not_enriched,Released,,listing_only
+F137,1991,Hum,Hindi,Hindi,,Mukul S. Anand,Laxmikant-Pyarelal,Action,Lead/supporting,Supporting,4 Mass-hero peak (1990-99),Feature,,RK-142,high,Released,,enriched_from_recall_needs_citation
+F138,1991,Farishtay,Hindi,Hindi,,,,,Supporting,Supporting,4 Mass-hero peak (1990-99),Feature,,RK-143,not_enriched,Released,,listing_only
+F139,1991,Khoon Ka Karz,Hindi,Hindi,,,,,Supporting,Supporting,4 Mass-hero peak (1990-99),Feature,,RK-144,not_enriched,Released,,listing_only
+F140,1991,Phool Bane Angaray,Hindi,Hindi,,,,,Supporting,Supporting,4 Mass-hero peak (1990-99),Feature,,RK-145,not_enriched,Released,,listing_only
+F141,1991,Nattukku Oru Nallavan,Tamil,Tamil,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-146,not_enriched,Released,,listing_only
+F142,1991,Shanti Kranti,Tamil,Tamil,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-147,not_enriched,Released,,listing_only
+F143,1991,Thalapathi,Tamil,Tamil,,Mani Ratnam,Ilaiyaraaja,Crime drama,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-148,high,Released,,enriched_from_recall_needs_citation
+F144,1992,Mannan,Tamil,Tamil,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-149,not_enriched,Released,,listing_only
+F145,1992,Tyagi,Hindi,Hindi,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-150,not_enriched,Released,,listing_only
+F146,1992,Annaamalai,Tamil,Tamil,,Suresh Krissna,Deva,Action / drama,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-151,high,Released,,enriched_from_recall_needs_citation
+F147,1992,Pandian,Tamil,Tamil,,S. P. Muthuraman,Ilaiyaraaja,Action,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-152,medium,Released,,enriched_low_confidence
+F148,1993,Insaniyat Ke Devta,Hindi,Hindi,,,,,Supporting,Supporting,4 Mass-hero peak (1990-99),Feature,,RK-153,not_enriched,Released,,listing_only
+F149,1993,Yejaman,Tamil,Tamil,,R. V. Udayakumar,Ilaiyaraaja,Family drama,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-154,high,Released,,enriched_from_recall_needs_citation
+F150,1993,Uzhaippali,Tamil,Tamil,,P. Vasu,Ilaiyaraaja,Action,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-155,medium,Released,,enriched_low_confidence
+F151,1993,Valli,Tamil,Tamil,,K. Natraj,Ilaiyaraaja,,Extended cameo,Cameo / guest,4 Mass-hero peak (1990-99),Feature,,RK-156,high,Released,,enriched_from_recall_needs_citation
+F152,1994,Veera,Tamil,Tamil,,Suresh Krissna,Ilaiyaraaja,Action / drama,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-157,high,Released,,enriched_from_recall_needs_citation
+F153,1995,Baashha,Tamil,Tamil,,Suresh Krissna,Deva,Action,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-158,high,Released,,enriched_from_recall_needs_citation
+F154,1995,Pedarayudu,Telugu,Telugu,,,,,Supporting,Supporting,4 Mass-hero peak (1990-99),Feature,,RK-159,not_enriched,Released,,listing_only
+F155,1995,Aatank Hi Aatank,Hindi,Hindi,,,,,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-160,not_enriched,Released,,listing_only
+F156,1995,Muthu,Tamil,Tamil,,K. S. Ravikumar,A. R. Rahman,Romance / drama,Dual role,Hero,4 Mass-hero peak (1990-99),Feature,,RK-161,medium,Released,,enriched_low_confidence
+F157,1995,Bhagya Debata,Bengali,Bengali,,,,,Guest appearance,Cameo / guest,4 Mass-hero peak (1990-99),Feature,,RK-162,not_enriched,Released,,listing_only
+F158,1997,Arunachalam,Tamil,Tamil,,Sundar C.,Deva,Comedy / drama,Dual role,Hero,4 Mass-hero peak (1990-99),Feature,,RK-163,high,Released,,enriched_from_recall_needs_citation
+F159,1999,Padayappa,Tamil,Tamil,,K. S. Ravikumar,A. R. Rahman,Action / family,Lead,Hero,4 Mass-hero peak (1990-99),Feature,,RK-164,high,Released,,enriched_from_recall_needs_citation
+F160,2000,Bulandi,Hindi,Hindi,,,,,Supporting,Supporting,5 Global / techno era (2000-16),Feature,,RK-165,not_enriched,Released,,listing_only
+F161,2002,Baba,Tamil,Tamil,,Suresh Krissna,A. R. Rahman,Spiritual fantasy,Lead,Hero,5 Global / techno era (2000-16),Feature,,RK-166,high,Released,,enriched_from_recall_needs_citation
+F162,2005,Chandramukhi,Tamil,Tamil,,P. Vasu,Vidyasagar,Horror / comedy,Dual role,Hero,5 Global / techno era (2000-16),Feature,,RK-167,high,Released,,enriched_from_recall_needs_citation
+F163,2007,Sivaji: The Boss,Tamil,Tamil,,S. Shankar,A. R. Rahman,Action / social,Lead,Hero,5 Global / techno era (2000-16),Feature,,RK-168,high,Released,,enriched_from_recall_needs_citation
+F164,2008,Kuselan,Tamil,Tamil; Telugu,Kathanayakudu,P. Vasu,G. V. Prakash Kumar,Comedy / drama,Extended cameo,Cameo / guest,5 Global / techno era (2000-16),Feature,,RK-169; RK-170,high,Released,,enriched_from_recall_needs_citation
+F165,2010,Enthiran,Tamil,Tamil,,S. Shankar,A. R. Rahman,Science fiction,Dual role,Hero,5 Global / techno era (2000-16),Feature,,RK-171,high,Released,,enriched_from_recall_needs_citation
+F166,2011,Ra.One,Hindi,Hindi,,Anubhav Sinha,Vishal-Shekhar,Science fiction,Cameo / CGI,Cameo / guest,5 Global / techno era (2000-16),Feature,,RK-172,high,Released,CGI cameo as Chitti; counted as cameo.,enriched_from_recall_needs_citation
+F167,2014,Kochadaiiyaan,Tamil,Tamil,,Soundarya R. Ashwin,A. R. Rahman,Animated epic,Triple role,Hero,5 Global / techno era (2000-16),Feature,,RK-173,high,Released,,enriched_from_recall_needs_citation
+F168,2014,Lingaa,Tamil,Tamil,,K. S. Ravikumar,A. R. Rahman,Action / period,Dual role,Hero,5 Global / techno era (2000-16),Feature,,RK-174,high,Released,,enriched_from_recall_needs_citation
+F169,2016,Kabali,Tamil,Tamil,,Pa. Ranjith,Santhosh Narayanan,Crime drama,Lead,Hero,5 Global / techno era (2000-16),Feature,,RK-175,high,Released,,enriched_from_recall_needs_citation
+F170,2017,Cinema Veeran,Tamil,Tamil,,,,Documentary,Narration,Cameo / guest,6 Elder-statesman era (2017-26),Documentary,,RK-176,high,Released,Documentary narration; excluded from acting-film counts.,enriched_from_recall_needs_citation
+F171,2018,Kaala,Tamil,Tamil,,Pa. Ranjith,Santhosh Narayanan,Political drama,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-177,high,Released,,enriched_from_recall_needs_citation
+F172,2018,2.0,Tamil,Tamil,,S. Shankar,A. R. Rahman,Science fiction,Multiple roles,Hero,6 Elder-statesman era (2017-26),Feature,,RK-178,high,Released,,enriched_from_recall_needs_citation
+F173,2019,Petta,Tamil,Tamil,,Karthik Subbaraj,Anirudh Ravichander,Action,Dual identity,Hero,6 Elder-statesman era (2017-26),Feature,,RK-179,high,Released,,enriched_from_recall_needs_citation
+F174,2020,Darbar,Tamil,Tamil,,A. R. Murugadoss,Anirudh Ravichander,Action,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-180,high,Released,,enriched_from_recall_needs_citation
+F175,2021,Annaatthe,Tamil,Tamil,,Siva,D. Imman,Action / family,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-181,medium,Released,,enriched_low_confidence
+F176,2023,Jailer,Tamil,Tamil,,Nelson Dilipkumar,Anirudh Ravichander,Action / dark comedy,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-182,high,Released,,enriched_from_recall_needs_citation
+F177,2024,Lal Salaam,Tamil,Tamil,,Aishwarya Rajinikanth,A. R. Rahman,Sports drama,Extended cameo,Cameo / guest,6 Elder-statesman era (2017-26),Feature,,RK-183,medium,Released,,enriched_low_confidence
+F178,2024,Vettaiyan,Tamil,Tamil,,T. J. Gnanavel,Anirudh Ravichander,Action thriller,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-184,high,Released,,enriched_from_recall_needs_citation
+F179,2025,Coolie,Tamil,Tamil,,Lokesh Kanagaraj,Anirudh Ravichander,Action thriller,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-185,high,Released,,enriched_from_recall_needs_citation
+F180,2026,Jailer 2,Tamil,Tamil,,Nelson Dilipkumar,Anirudh Ravichander,Action / dark comedy,Lead,Hero,6 Elder-statesman era (2017-26),Feature,,RK-186,high,"Released 15 Oct 2026 (theatrical; Tamil, Telugu, Hindi, Kannada)",Web-verified Dec 2026; reported >Rs 800 crore worldwide gross (trade estimates).,web_verified_2026

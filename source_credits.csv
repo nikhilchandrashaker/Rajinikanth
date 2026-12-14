@@ -1,0 +1,187 @@
+credit_id,film_id,year,title,language,character_credit,credit_type,source_id,v4_status,merged_into_production
+RK-001,F001,1975,Apoorva Raagangal,Tamil,Pandiyan,Lead/supporting credit,S1,source_listed_needs_crosscheck,no
+RK-002,F002,1976,Katha Sangama,Kannada,Kondaji,Supporting,S1,source_listed_needs_crosscheck,no
+RK-003,F003,1976,Anthuleni Katha,Telugu,Murthy,Major supporting,S1,source_listed_needs_crosscheck,no
+RK-004,F004,1976,Moondru Mudichu,Tamil,Prasath,Supporting,S1,source_listed_needs_crosscheck,no
+RK-005,F005,1976,Baalu Jenu,Kannada,Vasu,Supporting,S1,source_listed_needs_crosscheck,no
+RK-006,F006,1977,Avargal,Tamil,Ramanathan,Antagonist/supporting,S1,source_listed_needs_crosscheck,no
+RK-007,F007,1977,Kavikkuyil,Tamil,Murugan,Supporting,S1,source_listed_needs_crosscheck,no
+RK-008,F008,1977,Raghupathi Raghavan Rajaram,Tamil,Veeraiyan,Supporting,S1,source_listed_needs_crosscheck,no
+RK-009,F009,1977,Chilakamma Cheppindi,Telugu,Ravi,Lead,S1,source_listed_needs_crosscheck,no
+RK-010,F010,1977,Bhuvana Oru Kelvi Kuri,Tamil,Sampath,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-011,F011,1977,Ondu Premada Kathe,Kannada,Chairman of village panchayat,Supporting,S1,source_listed_needs_crosscheck,no
+RK-012,F012,1977,16 Vayathinile,Tamil,Parattai,Antagonist,S1,source_listed_needs_crosscheck,no
+RK-013,F013,1977,Sahodarara Savaal,Kannada,Somashekhar,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-014,F014,1977,Aadu Puli Attam,Tamil,Rajini,Supporting,S1,source_listed_needs_crosscheck,no
+RK-015,F015,1977,Gayathri,Tamil,Rajarathnam,Antagonist,S1,source_listed_needs_crosscheck,no
+RK-016,F016,1977,Kumkuma Rakshe,Kannada,Murali,Supporting,S1,source_listed_needs_crosscheck,no
+RK-017,F017,1977,Aaru Pushpangal,Tamil,Ravi,Supporting,S1,source_listed_needs_crosscheck,no
+RK-018,F018,1977,Tholireyi Gadichindi,Telugu,Chitti Babu,Supporting,S1,source_listed_needs_crosscheck,no
+RK-019,F019,1977,Aame Katha,Telugu,,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-020,F020,1977,Galate Samsara,Kannada,Sundar,Supporting,S1,source_listed_needs_crosscheck,no
+RK-021,F021,1978,Shankar Salim Simon,Tamil,Simon,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-022,F022,1978,Kiladi Kittu,Kannada,Srikanth,Supporting,S1,source_listed_needs_crosscheck,no
+RK-023,F023,1978,Annadammula Savaal,Telugu,Rangababu,Supporting,S1,source_listed_needs_crosscheck,no
+RK-024,F024,1978,Aayiram Jenmangal,Tamil,Ramesh,Supporting,S1,source_listed_needs_crosscheck,no
+RK-025,F025,1978,Maathu Tappada Maga,Kannada,Chandru,Supporting,S1,source_listed_needs_crosscheck,no
+RK-026,F026,1978,Mangudi Minor,Tamil,Kumar,Lead,S1,source_listed_needs_crosscheck,no
+RK-027,F027,1978,Bairavi,Tamil,Mookaiah,Lead,S1,source_listed_needs_crosscheck,no
+RK-028,F028,1978,Ilamai Oonjal Aadukirathu,Tamil,Murali,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-029,F029,1978,Sadhurangam,Tamil,Sundaresan,Lead,S1,source_listed_needs_crosscheck,no
+RK-030,F030,1978,Vanakkatukuriya Kathaliye,Tamil,Joe,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-031,F031,1978,Vayasu Pilichindi,Telugu,Murali,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-032,F032,1978,Mullum Malarum,Tamil,Kaali,Lead,S1,source_listed_needs_crosscheck,no
+RK-033,F033,1978,Iraivan Kodutha Varam,Tamil,Rajinikanth,Supporting,S1,source_listed_needs_crosscheck,no
+RK-034,F034,1978,Thappida Thala,Kannada,Devu,Lead,S1,source_listed_needs_crosscheck,no
+RK-035,F035,1978,Thappu Thalangal,Tamil,Devu,Lead,S1,source_listed_needs_crosscheck,no
+RK-036,F036,1978,Aval Appadithan,Tamil,Thyagu,Supporting,S1,source_listed_needs_crosscheck,no
+RK-037,F037,1978,Thai Meethu Sathiyam,Tamil,Babu,Lead,S1,source_listed_needs_crosscheck,no
+RK-038,F038,1978,En Kelvikku Enna Bathil,Tamil,Saravana,Lead,S1,source_listed_needs_crosscheck,no
+RK-039,F039,1978,Paavathin Sambalam,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-040,F040,1978,Justice Gopinath,Tamil,Ravi,Supporting,S1,source_listed_needs_crosscheck,no
+RK-041,F041,1978,Priya,Tamil,Ganesh,Lead,S1,source_listed_needs_crosscheck,no
+RK-042,F042,1979,Kuppathu Raja,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-043,F043,1979,Iddaru Asadhyule,Telugu,Bhaskar,Supporting,S1,source_listed_needs_crosscheck,no
+RK-044,F044,1979,Allauddinum Albhutha Vilakkum,Malayalam,Kamruddin,Lead/supporting,S1,source_listed_needs_crosscheck,yes
+RK-045,F044,1979,Allaudinaum Arputha Vilakkum,Tamil,Kamruddin,Lead/supporting,S1,source_listed_needs_crosscheck,primary
+RK-046,F045,1979,Ninaithale Inikkum,Tamil,Deepak,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-047,F046,1979,Andamaina Anubhavam,Telugu,Dilip,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-048,F047,1979,Thaayillamal Naan Illai,Tamil,Bichwa Bakri,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-049,F048,1979,Dharma Yuddham,Tamil,Vijay,Lead,S1,source_listed_needs_crosscheck,no
+RK-050,F049,1979,Naan Vazhavaippen,Tamil,Michael D'Souza,Lead,S1,source_listed_needs_crosscheck,no
+RK-051,F050,1979,Tiger,Telugu,Rashid,Supporting,S1,source_listed_needs_crosscheck,no
+RK-052,F051,1979,Aarilirunthu Arubathu Varai,Tamil,Santhanam,Lead,S1,source_listed_needs_crosscheck,no
+RK-053,F052,1979,Annai Oru Aalayam,Tamil,Vijay,Lead,S1,source_listed_needs_crosscheck,primary
+RK-054,F052,1979,Amma Evarikkaina Amma,Telugu,Vijay,Lead,S1,source_listed_needs_crosscheck,yes
+RK-055,F053,1980,Billa,Tamil,David Billa; Rajappa,Dual role,S1,source_listed_needs_crosscheck,no
+RK-056,F054,1980,Natchathiram,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-057,F055,1980,Ram Robert Rahim,Telugu,Inspector Ram,Lead,S1,source_listed_needs_crosscheck,no
+RK-058,F056,1980,Anbukku Naan Adimai,Tamil,Gopinath,Lead,S1,source_listed_needs_crosscheck,no
+RK-059,F057,1980,Kaali,Tamil,Kaali,Lead,S1,source_listed_needs_crosscheck,no
+RK-060,F058,1980,Mayadari Krishnudu,Telugu,Krishnudu,Lead,S1,source_listed_needs_crosscheck,no
+RK-061,F059,1980,Naan Potta Savaal,Tamil,Ramu / Shiva,Dual identity,S1,source_listed_needs_crosscheck,primary
+RK-062,F060,1980,Johnny,Tamil,Johnny; Vidyasagar,Dual role,S1,source_listed_needs_crosscheck,no
+RK-063,F061,1980,Ellam Un Kairasi,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-064,F062,1980,Polladhavan,Tamil,Manohar,Lead,S1,source_listed_needs_crosscheck,no
+RK-065,F063,1980,Murattu Kaalai,Tamil,Kaalaiyan,Lead,S1,source_listed_needs_crosscheck,no
+RK-066,F064,1981,Thee,Tamil,Rajashekar,Lead,S1,source_listed_needs_crosscheck,no
+RK-067,F065,1981,Kazhugu,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-068,F066,1981,Thillu Mullu,Tamil,Chandran / Indiran,Dual identity,S1,source_listed_needs_crosscheck,no
+RK-069,F067,1981,Garjanai,Tamil,Vijay,Lead,S1,source_listed_needs_crosscheck,primary
+RK-070,F067,1981,Garjanam,Malayalam,Vijay,Lead,S1,source_listed_needs_crosscheck,yes
+RK-071,F067,1981,Garjane,Kannada,Vijay,Lead,S1,source_listed_needs_crosscheck,yes
+RK-072,F068,1981,Netrikkan,Tamil,Chakravarthi; Santhosh,Dual role,S1,source_listed_needs_crosscheck,no
+RK-073,F069,1981,Ranuva Veeran,Tamil,Raghu,Lead,S1,source_listed_needs_crosscheck,no
+RK-074,F070,1982,Pokkiri Raja,Tamil,Ramesh; Raja,Dual role,S1,source_listed_needs_crosscheck,no
+RK-075,F071,1982,Thanikattu Raja,Tamil,Suryaprakash,Lead,S1,source_listed_needs_crosscheck,no
+RK-076,F072,1982,Ranga,Tamil,Ranganathan,Lead,S1,source_listed_needs_crosscheck,no
+RK-077,F073,1982,Pudukavithai,Tamil,Anand,Lead,S1,source_listed_needs_crosscheck,no
+RK-078,F074,1982,"Nandri, Meendum Varuga",Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-079,F075,1982,Enkeyo Ketta Kural,Tamil,Kumaran,Lead,S1,source_listed_needs_crosscheck,no
+RK-080,F076,1982,Moondru Mugam,Tamil,Alex Pandian; Arun; John,Triple role,S1,source_listed_needs_crosscheck,no
+RK-081,F077,1982,Agni Sakshi,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-082,F078,1983,Paayum Puli,Tamil,Bharani,Lead,S1,source_listed_needs_crosscheck,no
+RK-083,F079,1983,Uruvangal Maralam,Tamil,Himself / Raghavendrar,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-084,F080,1983,Thudikkum Karangal,Tamil,Gopi,Lead,S1,source_listed_needs_crosscheck,no
+RK-085,F081,1983,Andhaa Kaanoon,Hindi,Vijay Kumar Singh,Lead,S1,source_listed_needs_crosscheck,no
+RK-086,F082,1983,Thai Veedu,Tamil,Raju,Lead,S1,source_listed_needs_crosscheck,no
+RK-087,F083,1983,Sivappu Sooriyan,Tamil,Vijay,Lead,S1,source_listed_needs_crosscheck,no
+RK-088,F084,1983,Jeet Hamaari,Hindi,Raju,Lead,S1,source_listed_needs_crosscheck,no
+RK-089,F085,1983,Adutha Varisu,Tamil,Kannan,Lead,S1,source_listed_needs_crosscheck,no
+RK-090,F086,1983,Thanga Magan,Tamil,Arun,Lead,S1,source_listed_needs_crosscheck,no
+RK-091,F087,1984,Meri Adalat,Hindi,Inspector Ashok,Lead,S1,source_listed_needs_crosscheck,no
+RK-092,F088,1984,Naan Mahan Alla,Tamil,Vishwanath,Lead,S1,source_listed_needs_crosscheck,no
+RK-093,F089,1984,Thambikku Entha Ooru,Tamil,Balu,Lead,S1,source_listed_needs_crosscheck,no
+RK-094,F090,1984,Kai Kodukkum Kai,Tamil,Kaalimuthu,Lead,S1,source_listed_needs_crosscheck,no
+RK-095,F059,1984,Idhe Naa Savaal,Telugu,Ramu / Shiva,Lead,S1,source_listed_needs_crosscheck,yes
+RK-096,F091,1984,Anbulla Rajinikanth,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-097,F092,1984,Gangvaa,Hindi,Gangvaa,Lead,S1,source_listed_needs_crosscheck,no
+RK-098,F093,1984,Nallavanukku Nallavan,Tamil,Manikkam,Lead,S1,source_listed_needs_crosscheck,no
+RK-099,F094,1984,John Jani Janardhan,Hindi,John Mendez; Janardhan Gupta; Jani,Triple role,S1,source_listed_needs_crosscheck,no
+RK-100,F095,1985,Nyayam Meere Cheppali,Telugu,Aathmaram,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-101,F096,1985,Naan Sigappu Manithan,Tamil,Vijay,Lead,S1,source_listed_needs_crosscheck,no
+RK-102,F097,1985,Mahaguru,Hindi,Vijay,Lead,S1,source_listed_needs_crosscheck,no
+RK-103,F098,1985,Un Kannil Neer Vazhinthal,Tamil,Ravi,Lead,S1,source_listed_needs_crosscheck,no
+RK-104,F099,1985,Wafadaar,Hindi,Ranga,Lead,S1,source_listed_needs_crosscheck,no
+RK-105,F100,1985,Sri Raghavendrar,Tamil,Sri Raghavendra,Lead,S1,source_listed_needs_crosscheck,no
+RK-106,F101,1985,Geraftaar,Hindi,Inspector Hussain,Cameo,S1,source_listed_needs_crosscheck,no
+RK-107,F102,1985,Yaar?,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-108,F103,1985,Bewafai,Hindi,Ranveer,Lead,S1,source_listed_needs_crosscheck,no
+RK-109,F104,1985,Padikkadavan,Tamil,Rajendran,Lead,S1,source_listed_needs_crosscheck,no
+RK-110,F105,1986,Mr. Bharath,Tamil,Bharath,Lead,S1,source_listed_needs_crosscheck,no
+RK-111,F106,1986,Naan Adimai Illai,Tamil,Vijay,Lead,S1,source_listed_needs_crosscheck,no
+RK-112,F107,1986,Jeevana Poratam,Telugu,Ravi,Lead,S1,source_listed_needs_crosscheck,no
+RK-113,F108,1986,Viduthalai,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-114,F109,1986,Bhagwaan Dada,Hindi,Bhagwan Dada,Supporting,S1,source_listed_needs_crosscheck,no
+RK-115,F110,1986,Kodai Mazhai,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-116,F111,1986,Asli Naqli,Hindi,Birju Ustad,Lead,S1,source_listed_needs_crosscheck,no
+RK-117,F112,1986,Dosti Dushmani,Hindi,Ranjeet,Lead,S1,source_listed_needs_crosscheck,no
+RK-118,F113,1986,Maaveeran,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-119,F114,1987,Daku Hasina,Hindi,Mangal Singh,Cameo,S1,source_listed_needs_crosscheck,no
+RK-120,F115,1987,Velaikaran,Tamil,Raghupathi,Lead,S1,source_listed_needs_crosscheck,no
+RK-121,F116,1987,Insaaf Kaun Karega,Hindi,Vikram Singh,Lead,S1,source_listed_needs_crosscheck,no
+RK-122,F117,1987,Oorkavalan,Tamil,Kangeyan,Lead,S1,source_listed_needs_crosscheck,no
+RK-123,F118,1987,Manithan,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-124,F119,1987,Manathil Urudhi Vendum,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-125,F120,1987,Uttar Dakshin,Hindi,Shankaran,Lead,S1,source_listed_needs_crosscheck,no
+RK-126,F121,1988,Tamacha,Hindi,Vikram Pratap Singh,Lead,S1,source_listed_needs_crosscheck,no
+RK-127,F122,1988,Guru Sishyan,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-128,F123,1988,Dharmathin Thalaivan,Tamil,Balasubramanian; Shankar,Dual role,S1,source_listed_needs_crosscheck,no
+RK-129,F124,1988,Bloodstone,English,Shyam Sabu,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-130,F125,1988,Kodi Parakkuthu,Tamil,DCP Erode Shivagiri,Lead,S1,source_listed_needs_crosscheck,no
+RK-131,F126,1989,Rajadhi Raja,Tamil,Rajashekar; Chinnarasu,Dual role,S1,source_listed_needs_crosscheck,no
+RK-132,F127,1989,Gair Kanooni,Hindi,Adam Khan; Azam Khan,Cameo,S1,source_listed_needs_crosscheck,no
+RK-133,F128,1989,Siva,Tamil,Siva,Lead,S1,source_listed_needs_crosscheck,no
+RK-134,F129,1989,Raja Chinna Roja,Tamil,Raja,Lead,S1,source_listed_needs_crosscheck,no
+RK-135,F130,1989,Mappillai,Tamil,Aarumugam,Lead,S1,source_listed_needs_crosscheck,no
+RK-136,F131,1989,Bhrashtachar,Hindi,Abdul Sattar,Cameo,S1,source_listed_needs_crosscheck,no
+RK-137,F132,1989,ChaalBaaz,Hindi,Jaggu,Supporting,S1,source_listed_needs_crosscheck,no
+RK-138,F133,1990,Panakkaran,Tamil,Muthu,Lead,S1,source_listed_needs_crosscheck,no
+RK-139,F134,1990,Periya Idathu Pillai,Tamil,Himself,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-140,F135,1990,Athisaya Piravi,Tamil,Kaalai; Balu,Dual role,S1,source_listed_needs_crosscheck,no
+RK-141,F136,1991,Dharma Durai,Tamil,Dharma Durai,Lead,S1,source_listed_needs_crosscheck,no
+RK-142,F137,1991,Hum,Hindi,Kumar Malhotra,Lead/supporting,S1,source_listed_needs_crosscheck,no
+RK-143,F138,1991,Farishtay,Hindi,Arjun Thange,Supporting,S1,source_listed_needs_crosscheck,no
+RK-144,F139,1991,Khoon Ka Karz,Hindi,Kishan,Supporting,S1,source_listed_needs_crosscheck,no
+RK-145,F140,1991,Phool Bane Angaray,Hindi,Ranjeet Singh,Supporting,S1,source_listed_needs_crosscheck,no
+RK-146,F141,1991,Nattukku Oru Nallavan,Tamil,Subhash,Lead,S1,source_listed_needs_crosscheck,no
+RK-147,F142,1991,Shanti Kranti,Tamil,,Lead,S1,source_listed_needs_crosscheck,no
+RK-148,F143,1991,Thalapathi,Tamil,Surya,Lead,S1,source_listed_needs_crosscheck,no
+RK-149,F144,1992,Mannan,Tamil,Krishnan,Lead,S1,source_listed_needs_crosscheck,no
+RK-150,F145,1992,Tyagi,Hindi,Shankar G. Dayal,Lead,S1,source_listed_needs_crosscheck,no
+RK-151,F146,1992,Annaamalai,Tamil,Annamalai,Lead,S1,source_listed_needs_crosscheck,no
+RK-152,F147,1992,Pandian,Tamil,Pandian IPS,Lead,S1,source_listed_needs_crosscheck,no
+RK-153,F148,1993,Insaniyat Ke Devta,Hindi,Anwar,Supporting,S1,source_listed_needs_crosscheck,no
+RK-154,F149,1993,Yejaman,Tamil,Kanthavelu Vanavarayan,Lead,S1,source_listed_needs_crosscheck,no
+RK-155,F150,1993,Uzhaippali,Tamil,Thamizharasan,Lead,S1,source_listed_needs_crosscheck,no
+RK-156,F151,1993,Valli,Tamil,Veeraiyan,Extended cameo,S1,source_listed_needs_crosscheck,no
+RK-157,F152,1994,Veera,Tamil,Muthuveerappan,Lead,S1,source_listed_needs_crosscheck,no
+RK-158,F153,1995,Baashha,Tamil,Manikkam / Manik Baashha,Lead,S1,source_listed_needs_crosscheck,no
+RK-159,F154,1995,Pedarayudu,Telugu,Paparayudu,Supporting,S1,source_listed_needs_crosscheck,no
+RK-160,F155,1995,Aatank Hi Aatank,Hindi,Munna,Lead,S1,source_listed_needs_crosscheck,no
+RK-161,F156,1995,Muthu,Tamil,Muthu; Zamindar,Dual role,S1,source_listed_needs_crosscheck,no
+RK-162,F157,1995,Bhagya Debata,Bengali,Singer,Guest appearance,S1,source_listed_needs_crosscheck,no
+RK-163,F158,1997,Arunachalam,Tamil,Arunachalam; Vedachalam,Dual role,S1,source_listed_needs_crosscheck,no
+RK-164,F159,1999,Padayappa,Tamil,Aarupadayappan,Lead,S1,source_listed_needs_crosscheck,no
+RK-165,F160,2000,Bulandi,Hindi,Ghajraj Thakur,Supporting,S1,source_listed_needs_crosscheck,no
+RK-166,F161,2002,Baba,Tamil,Baba; Mahavatar Babaji (voice),Lead,S1,source_listed_needs_crosscheck,no
+RK-167,F162,2005,Chandramukhi,Tamil,Dr. Saravanan; Vettaiyan Raja,Dual role,S1,source_listed_needs_crosscheck,no
+RK-168,F163,2007,Sivaji: The Boss,Tamil,Sivaji Arumugam,Lead,S1,source_listed_needs_crosscheck,no
+RK-169,F164,2008,Kuselan,Tamil,Ashok Kumar,Extended cameo,S1,source_listed_needs_crosscheck,primary
+RK-170,F164,2008,Kathanayakudu,Telugu,Ashok Kumar,Extended cameo,S1,source_listed_needs_crosscheck,yes
+RK-171,F165,2010,Enthiran,Tamil,Vaseegaran; Chitti,Dual role,S1,source_listed_needs_crosscheck,no
+RK-172,F166,2011,Ra.One,Hindi,Chitti,Cameo / CGI,S1,source_listed_needs_crosscheck,no
+RK-173,F167,2014,Kochadaiiyaan,Tamil,Kochadaiiyaan; Ranadheeran; Senadheeran,Triple role,S1,source_listed_needs_crosscheck,no
+RK-174,F168,2014,Lingaa,Tamil,K. Lingeswaran; Raja Lingeswaran,Dual role,S1,source_listed_needs_crosscheck,no
+RK-175,F169,2016,Kabali,Tamil,Kabaliswaran,Lead,S1,source_listed_needs_crosscheck,no
+RK-176,F170,2017,Cinema Veeran,Tamil,Narrator,Narration,S1,source_listed_needs_crosscheck,no
+RK-177,F171,2018,Kaala,Tamil,Karikaalan Vengaiyan,Lead,S1,source_listed_needs_crosscheck,no
+RK-178,F172,2018,2.0,Tamil,Vaseegaran; Chitti; Kutti,Multiple roles,S1,source_listed_needs_crosscheck,no
+RK-179,F173,2019,Petta,Tamil,Petta Velan / Kaali,Dual identity,S1,source_listed_needs_crosscheck,no
+RK-180,F174,2020,Darbar,Tamil,Aaditya Arunachalam IPS,Lead,S1,source_listed_needs_crosscheck,no
+RK-181,F175,2021,Annaatthe,Tamil,Kaalaiyan,Lead,S1,source_listed_needs_crosscheck,no
+RK-182,F176,2023,Jailer,Tamil,Muthuvel Pandian / Tiger,Lead,S1,source_listed_needs_crosscheck,no
+RK-183,F177,2024,Lal Salaam,Tamil,D. G. Mohideen,Extended cameo,S1,source_listed_needs_crosscheck,no
+RK-184,F178,2024,Vettaiyan,Tamil,SP V. Athiyan IPS,Lead,S1,source_listed_needs_crosscheck,no
+RK-185,F179,2025,Coolie,Tamil,Devaraj / Deva,Lead,S1,source_listed_needs_crosscheck,no
+RK-186,F180,2026,Jailer 2,Tamil,Tiger Muthuvel Pandian,Lead,S1,source_listed_needs_crosscheck,no

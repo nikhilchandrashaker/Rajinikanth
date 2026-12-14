@@ -1,0 +1,119 @@
+film_id,year,title,language,rajini_role_type,to_find,check_first
+F002,1976,Katha Sangama,Kannada,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F003,1976,Anthuleni Katha,Telugu,Major supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F005,1976,Baalu Jenu,Kannada,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F008,1977,Raghupathi Raghavan Rajaram,Tamil,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F009,1977,Chilakamma Cheppindi,Telugu,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F010,1977,Bhuvana Oru Kelvi Kuri,Tamil,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F013,1977,Sahodarara Savaal,Kannada,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F014,1977,Aadu Puli Attam,Tamil,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F015,1977,Gayathri,Tamil,Antagonist,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F016,1977,Kumkuma Rakshe,Kannada,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F017,1977,Aaru Pushpangal,Tamil,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F018,1977,Tholireyi Gadichindi,Telugu,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F019,1977,Aame Katha,Telugu,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F020,1977,Galate Samsara,Kannada,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F021,1978,Shankar Salim Simon,Tamil,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F022,1978,Kiladi Kittu,Kannada,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F023,1978,Annadammula Savaal,Telugu,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F024,1978,Aayiram Jenmangal,Tamil,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F025,1978,Maathu Tappada Maga,Kannada,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F026,1978,Mangudi Minor,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F027,1978,Bairavi,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F028,1978,Ilamai Oonjal Aadukirathu,Tamil,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F029,1978,Sadhurangam,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F030,1978,Vanakkatukuriya Kathaliye,Tamil,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F031,1978,Vayasu Pilichindi,Telugu,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F033,1978,Iraivan Kodutha Varam,Tamil,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F037,1978,Thai Meethu Sathiyam,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F038,1978,En Kelvikku Enna Bathil,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F039,1978,Paavathin Sambalam,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F040,1978,Justice Gopinath,Tamil,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F041,1978,Priya,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F042,1979,Kuppathu Raja,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F043,1979,Iddaru Asadhyule,Telugu,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F046,1979,Andamaina Anubhavam,Telugu,Lead/supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F047,1979,Thaayillamal Naan Illai,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F048,1979,Dharma Yuddham,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F049,1979,Naan Vazhavaippen,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F050,1979,Tiger,Telugu,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F052,1979,Annai Oru Aalayam,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F054,1980,Natchathiram,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F055,1980,Ram Robert Rahim,Telugu,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F056,1980,Anbukku Naan Adimai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F057,1980,Kaali,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F058,1980,Mayadari Krishnudu,Telugu,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F059,1980,Naan Potta Savaal,Tamil,Dual identity,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F061,1980,Ellam Un Kairasi,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F062,1980,Polladhavan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F064,1981,Thee,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F065,1981,Kazhugu,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F067,1981,Garjanai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F069,1981,Ranuva Veeran,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F070,1982,Pokkiri Raja,Tamil,Dual role,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F071,1982,Thanikattu Raja,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F072,1982,Ranga,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F073,1982,Pudukavithai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F074,1982,"Nandri, Meendum Varuga",Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F075,1982,Enkeyo Ketta Kural,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F077,1982,Agni Sakshi,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F078,1983,Paayum Puli,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F079,1983,Uruvangal Maralam,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F080,1983,Thudikkum Karangal,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F082,1983,Thai Veedu,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F083,1983,Sivappu Sooriyan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F084,1983,Jeet Hamaari,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F085,1983,Adutha Varisu,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F086,1983,Thanga Magan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F088,1984,Naan Mahan Alla,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F089,1984,Thambikku Entha Ooru,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F090,1984,Kai Kodukkum Kai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F091,1984,Anbulla Rajinikanth,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F092,1984,Gangvaa,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F094,1984,John Jani Janardhan,Hindi,Triple role,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F095,1985,Nyayam Meere Cheppali,Telugu,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F096,1985,Naan Sigappu Manithan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F097,1985,Mahaguru,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F098,1985,Un Kannil Neer Vazhinthal,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F099,1985,Wafadaar,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F102,1985,Yaar?,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F103,1985,Bewafai,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F104,1985,Padikkadavan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F105,1986,Mr. Bharath,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F106,1986,Naan Adimai Illai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F107,1986,Jeevana Poratam,Telugu,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F108,1986,Viduthalai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F110,1986,Kodai Mazhai,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F111,1986,Asli Naqli,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F112,1986,Dosti Dushmani,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F113,1986,Maaveeran,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F114,1987,Daku Hasina,Hindi,Cameo,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F116,1987,Insaaf Kaun Karega,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F118,1987,Manithan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F119,1987,Manathil Urudhi Vendum,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F120,1987,Uttar Dakshin,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F121,1988,Tamacha,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F122,1988,Guru Sishyan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F125,1988,Kodi Parakkuthu,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F126,1989,Rajadhi Raja,Tamil,Dual role,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F127,1989,Gair Kanooni,Hindi,Cameo,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F129,1989,Raja Chinna Roja,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F130,1989,Mappillai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F131,1989,Bhrashtachar,Hindi,Cameo,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F132,1989,ChaalBaaz,Hindi,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F133,1990,Panakkaran,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F134,1990,Periya Idathu Pillai,Tamil,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F135,1990,Athisaya Piravi,Tamil,Dual role,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F136,1991,Dharma Durai,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F138,1991,Farishtay,Hindi,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F139,1991,Khoon Ka Karz,Hindi,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F140,1991,Phool Bane Angaray,Hindi,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F141,1991,Nattukku Oru Nallavan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F142,1991,Shanti Kranti,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F144,1992,Mannan,Tamil,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F145,1992,Tyagi,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F148,1993,Insaniyat Ke Devta,Hindi,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F154,1995,Pedarayudu,Telugu,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F155,1995,Aatank Hi Aatank,Hindi,Lead,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F157,1995,Bhagya Debata,Bengali,Guest appearance,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph
+F160,2000,Bulandi,Hindi,Supporting,character occupation; director; music; main cast,S3 RajiniFans; S4 IMDb; S2 Cinegraph

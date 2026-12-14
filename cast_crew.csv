@@ -1,0 +1,309 @@
+film_id,film_title,year,person,role,confidence
+F001,Apoorva Raagangal,1975,K. Balachander,Director,high
+F001,Apoorva Raagangal,1975,M. S. Viswanathan,Music director,high
+F001,Apoorva Raagangal,1975,Kamal Haasan,Co-star / cast,medium
+F001,Apoorva Raagangal,1975,Srividya,Co-star / cast,medium
+F001,Apoorva Raagangal,1975,Jayasudha,Co-star / cast,medium
+F001,Apoorva Raagangal,1975,Nagesh,Co-star / cast,medium
+F004,Moondru Mudichu,1976,K. Balachander,Director,high
+F004,Moondru Mudichu,1976,M. S. Viswanathan,Music director,high
+F004,Moondru Mudichu,1976,Kamal Haasan,Co-star / cast,medium
+F004,Moondru Mudichu,1976,Sridevi,Co-star / cast,medium
+F006,Avargal,1977,K. Balachander,Director,high
+F006,Avargal,1977,M. S. Viswanathan,Music director,high
+F006,Avargal,1977,Sujatha,Co-star / cast,medium
+F006,Avargal,1977,Kamal Haasan,Co-star / cast,medium
+F007,Kavikkuyil,1977,Devaraj-Mohan,Director,medium
+F007,Kavikkuyil,1977,Ilaiyaraaja,Music director,medium
+F007,Kavikkuyil,1977,Sivakumar,Co-star / cast,medium
+F007,Kavikkuyil,1977,Sridevi,Co-star / cast,medium
+F012,16 Vayathinile,1977,Bharathiraja,Director,high
+F012,16 Vayathinile,1977,Ilaiyaraaja,Music director,high
+F012,16 Vayathinile,1977,Kamal Haasan,Co-star / cast,medium
+F012,16 Vayathinile,1977,Sridevi,Co-star / cast,medium
+F032,Mullum Malarum,1978,J. Mahendran,Director,high
+F032,Mullum Malarum,1978,Ilaiyaraaja,Music director,high
+F032,Mullum Malarum,1978,Sarath Babu,Co-star / cast,medium
+F032,Mullum Malarum,1978,Shoba,Co-star / cast,medium
+F032,Mullum Malarum,1978,Fatafat Jayalakshmi,Co-star / cast,medium
+F034,Thappida Thala,1978,K. Balachander,Director,high
+F034,Thappida Thala,1978,M. S. Viswanathan,Music director,high
+F034,Thappida Thala,1978,Saritha,Co-star / cast,medium
+F035,Thappu Thalangal,1978,K. Balachander,Director,high
+F035,Thappu Thalangal,1978,M. S. Viswanathan,Music director,high
+F035,Thappu Thalangal,1978,Saritha,Co-star / cast,medium
+F036,Aval Appadithan,1978,C. V. Rajendran,Director,medium
+F036,Aval Appadithan,1978,Ilaiyaraaja,Music director,high
+F036,Aval Appadithan,1978,Kamal Haasan,Co-star / cast,medium
+F036,Aval Appadithan,1978,Sripriya,Co-star / cast,medium
+F044,Allaudinaum Arputha Vilakkum,1979,I. V. Sasi,Director,medium
+F044,Allaudinaum Arputha Vilakkum,1979,Ilaiyaraaja,Music director,medium
+F044,Allaudinaum Arputha Vilakkum,1979,Kamal Haasan,Co-star / cast,medium
+F045,Ninaithale Inikkum,1979,K. Balachander,Director,high
+F045,Ninaithale Inikkum,1979,M. S. Viswanathan,Music director,high
+F045,Ninaithale Inikkum,1979,Kamal Haasan,Co-star / cast,medium
+F045,Ninaithale Inikkum,1979,Jayaprada,Co-star / cast,medium
+F051,Aarilirunthu Arubathu Varai,1979,S. P. Muthuraman,Director,high
+F051,Aarilirunthu Arubathu Varai,1979,M. S. Viswanathan,Music director,high
+F053,Billa,1980,R. Krishnamoorthy,Director,medium
+F053,Billa,1980,M. S. Viswanathan,Music director,medium
+F053,Billa,1980,Sripriya,Co-star / cast,medium
+F060,Johnny,1980,J. Mahendran,Director,high
+F060,Johnny,1980,Ilaiyaraaja,Music director,high
+F060,Johnny,1980,Sridevi,Co-star / cast,medium
+F060,Johnny,1980,Deepa,Co-star / cast,medium
+F063,Murattu Kaalai,1980,S. P. Muthuraman,Director,high
+F063,Murattu Kaalai,1980,Ilaiyaraaja,Music director,high
+F066,Thillu Mullu,1981,K. Balachander,Director,high
+F066,Thillu Mullu,1981,M. S. Viswanathan,Music director,high
+F066,Thillu Mullu,1981,Madhavi,Co-star / cast,medium
+F066,Thillu Mullu,1981,Thengai Srinivasan,Co-star / cast,medium
+F066,Thillu Mullu,1981,Kamal Haasan (cameo),Co-star / cast,medium
+F068,Netrikkan,1981,S. P. Muthuraman,Director,high
+F068,Netrikkan,1981,Ilaiyaraaja,Music director,medium
+F068,Netrikkan,1981,Saritha,Co-star / cast,medium
+F068,Netrikkan,1981,Lakshmi,Co-star / cast,medium
+F068,Netrikkan,1981,Menaka,Co-star / cast,medium
+F076,Moondru Mugam,1982,P. Jagannath,Director,medium
+F076,Moondru Mugam,1982,Chandrabose,Music director,medium
+F081,Andhaa Kaanoon,1983,T. Rama Rao,Director,high
+F081,Andhaa Kaanoon,1983,Laxmikant-Pyarelal,Music director,medium
+F081,Andhaa Kaanoon,1983,Amitabh Bachchan,Co-star / cast,medium
+F081,Andhaa Kaanoon,1983,Hema Malini,Co-star / cast,medium
+F081,Andhaa Kaanoon,1983,Reena Roy,Co-star / cast,medium
+F081,Andhaa Kaanoon,1983,Danny Denzongpa,Co-star / cast,medium
+F081,Andhaa Kaanoon,1983,Pran,Co-star / cast,medium
+F093,Nallavanukku Nallavan,1984,S. P. Muthuraman,Director,high
+F093,Nallavanukku Nallavan,1984,Ilaiyaraaja,Music director,high
+F093,Nallavanukku Nallavan,1984,Radha,Co-star / cast,medium
+F093,Nallavanukku Nallavan,1984,Karthik,Co-star / cast,medium
+F093,Nallavanukku Nallavan,1984,Raghuvaran,Co-star / cast,medium
+F100,Sri Raghavendrar,1985,S. P. Muthuraman,Director,high
+F100,Sri Raghavendrar,1985,Ilaiyaraaja,Music director,high
+F100,Sri Raghavendrar,1985,Lakshmi,Co-star / cast,medium
+F101,Geraftaar,1985,Prayag Raj,Director,high
+F101,Geraftaar,1985,Laxmikant-Pyarelal,Music director,medium
+F101,Geraftaar,1985,Amitabh Bachchan,Co-star / cast,medium
+F101,Geraftaar,1985,Kamal Haasan,Co-star / cast,medium
+F109,Bhagwaan Dada,1986,J. Om Prakash,Director,high
+F109,Bhagwaan Dada,1986,Rajesh Roshan,Music director,medium
+F109,Bhagwaan Dada,1986,Rakesh Roshan,Co-star / cast,medium
+F109,Bhagwaan Dada,1986,Hrithik Roshan (child),Co-star / cast,medium
+F115,Velaikaran,1987,S. P. Muthuraman,Director,high
+F115,Velaikaran,1987,Ilaiyaraaja,Music director,high
+F115,Velaikaran,1987,Amala,Co-star / cast,medium
+F117,Oorkavalan,1987,Manobala,Director,medium
+F117,Oorkavalan,1987,Ilaiyaraaja,Music director,high
+F123,Dharmathin Thalaivan,1988,S. P. Muthuraman,Director,medium
+F123,Dharmathin Thalaivan,1988,Ilaiyaraaja,Music director,high
+F123,Dharmathin Thalaivan,1988,Prabhu,Co-star / cast,medium
+F123,Dharmathin Thalaivan,1988,Suhasini,Co-star / cast,medium
+F123,Dharmathin Thalaivan,1988,Khushbu,Co-star / cast,medium
+F124,Bloodstone,1988,Dwight H. Little,Director,high
+F124,Bloodstone,1988,Laxmikant-Pyarelal,Music director,medium
+F124,Bloodstone,1988,Brett Stimely,Co-star / cast,medium
+F124,Bloodstone,1988,Anna Nicholas,Co-star / cast,medium
+F124,Bloodstone,1988,Charles Napier,Co-star / cast,medium
+F128,Siva,1989,Amirtham,Director,high
+F128,Siva,1989,Ilaiyaraaja,Music director,high
+F128,Siva,1989,Shobana,Co-star / cast,medium
+F128,Siva,1989,Raghuvaran,Co-star / cast,medium
+F137,Hum,1991,Mukul S. Anand,Director,high
+F137,Hum,1991,Laxmikant-Pyarelal,Music director,high
+F137,Hum,1991,Amitabh Bachchan,Co-star / cast,medium
+F137,Hum,1991,Govinda,Co-star / cast,medium
+F137,Hum,1991,Kimi Katkar,Co-star / cast,medium
+F137,Hum,1991,Anupam Kher,Co-star / cast,medium
+F137,Hum,1991,Danny Denzongpa,Co-star / cast,medium
+F143,Thalapathi,1991,Mani Ratnam,Director,high
+F143,Thalapathi,1991,Ilaiyaraaja,Music director,high
+F143,Thalapathi,1991,Mammootty,Co-star / cast,medium
+F143,Thalapathi,1991,Arvind Swami,Co-star / cast,medium
+F143,Thalapathi,1991,Shobana,Co-star / cast,medium
+F143,Thalapathi,1991,Srividya,Co-star / cast,medium
+F143,Thalapathi,1991,Amrish Puri,Co-star / cast,medium
+F146,Annaamalai,1992,Suresh Krissna,Director,high
+F146,Annaamalai,1992,Deva,Music director,high
+F146,Annaamalai,1992,Khushbu,Co-star / cast,medium
+F146,Annaamalai,1992,Sarath Babu,Co-star / cast,medium
+F146,Annaamalai,1992,Radha Ravi,Co-star / cast,medium
+F146,Annaamalai,1992,Manorama,Co-star / cast,medium
+F147,Pandian,1992,S. P. Muthuraman,Director,medium
+F147,Pandian,1992,Ilaiyaraaja,Music director,medium
+F147,Pandian,1992,Khushbu,Co-star / cast,medium
+F149,Yejaman,1993,R. V. Udayakumar,Director,high
+F149,Yejaman,1993,Ilaiyaraaja,Music director,high
+F149,Yejaman,1993,Meena,Co-star / cast,medium
+F149,Yejaman,1993,Aishwarya,Co-star / cast,medium
+F149,Yejaman,1993,Napoleon,Co-star / cast,medium
+F149,Yejaman,1993,Goundamani,Co-star / cast,medium
+F150,Uzhaippali,1993,P. Vasu,Director,medium
+F150,Uzhaippali,1993,Ilaiyaraaja,Music director,high
+F150,Uzhaippali,1993,Roja,Co-star / cast,medium
+F150,Uzhaippali,1993,Raghuvaran,Co-star / cast,medium
+F150,Uzhaippali,1993,Goundamani,Co-star / cast,medium
+F151,Valli,1993,K. Natraj,Director,high
+F151,Valli,1993,Ilaiyaraaja,Music director,high
+F152,Veera,1994,Suresh Krissna,Director,high
+F152,Veera,1994,Ilaiyaraaja,Music director,high
+F152,Veera,1994,Meena,Co-star / cast,medium
+F152,Veera,1994,Roja,Co-star / cast,medium
+F152,Veera,1994,Raghuvaran,Co-star / cast,medium
+F153,Baashha,1995,Suresh Krissna,Director,high
+F153,Baashha,1995,Deva,Music director,high
+F153,Baashha,1995,Nagma,Co-star / cast,medium
+F153,Baashha,1995,Raghuvaran,Co-star / cast,medium
+F153,Baashha,1995,Anandaraj,Co-star / cast,medium
+F153,Baashha,1995,Charan Raj,Co-star / cast,medium
+F153,Baashha,1995,Janagaraj,Co-star / cast,medium
+F156,Muthu,1995,K. S. Ravikumar,Director,high
+F156,Muthu,1995,A. R. Rahman,Music director,high
+F156,Muthu,1995,Meena,Co-star / cast,medium
+F156,Muthu,1995,Sarath Babu,Co-star / cast,medium
+F156,Muthu,1995,Radha Ravi,Co-star / cast,medium
+F158,Arunachalam,1997,Sundar C.,Director,high
+F158,Arunachalam,1997,Deva,Music director,high
+F158,Arunachalam,1997,Soundarya,Co-star / cast,medium
+F158,Arunachalam,1997,Rambha,Co-star / cast,medium
+F158,Arunachalam,1997,Jayasudha,Co-star / cast,medium
+F158,Arunachalam,1997,Raghuvaran,Co-star / cast,medium
+F158,Arunachalam,1997,Vijayakumar,Co-star / cast,medium
+F159,Padayappa,1999,K. S. Ravikumar,Director,high
+F159,Padayappa,1999,A. R. Rahman,Music director,high
+F159,Padayappa,1999,Ramya Krishnan,Co-star / cast,medium
+F159,Padayappa,1999,Soundarya,Co-star / cast,medium
+F159,Padayappa,1999,Sivaji Ganesan,Co-star / cast,medium
+F159,Padayappa,1999,Lakshmi,Co-star / cast,medium
+F159,Padayappa,1999,Nassar,Co-star / cast,medium
+F159,Padayappa,1999,Radha Ravi,Co-star / cast,medium
+F161,Baba,2002,Suresh Krissna,Director,high
+F161,Baba,2002,A. R. Rahman,Music director,high
+F161,Baba,2002,Manisha Koirala,Co-star / cast,medium
+F161,Baba,2002,Ashish Vidyarthi,Co-star / cast,medium
+F161,Baba,2002,Goundamani,Co-star / cast,medium
+F162,Chandramukhi,2005,P. Vasu,Director,high
+F162,Chandramukhi,2005,Vidyasagar,Music director,high
+F162,Chandramukhi,2005,Jyothika,Co-star / cast,medium
+F162,Chandramukhi,2005,Nayanthara,Co-star / cast,medium
+F162,Chandramukhi,2005,Prabhu,Co-star / cast,medium
+F162,Chandramukhi,2005,Vadivelu,Co-star / cast,medium
+F162,Chandramukhi,2005,Nassar,Co-star / cast,medium
+F163,Sivaji: The Boss,2007,S. Shankar,Director,high
+F163,Sivaji: The Boss,2007,A. R. Rahman,Music director,high
+F163,Sivaji: The Boss,2007,Shriya Saran,Co-star / cast,medium
+F163,Sivaji: The Boss,2007,Suman,Co-star / cast,medium
+F163,Sivaji: The Boss,2007,Vivek,Co-star / cast,medium
+F163,Sivaji: The Boss,2007,Manivannan,Co-star / cast,medium
+F164,Kuselan,2008,P. Vasu,Director,high
+F164,Kuselan,2008,G. V. Prakash Kumar,Music director,high
+F164,Kuselan,2008,Pasupathy,Co-star / cast,medium
+F164,Kuselan,2008,Meena,Co-star / cast,medium
+F164,Kuselan,2008,Nayanthara,Co-star / cast,medium
+F164,Kuselan,2008,Vadivelu,Co-star / cast,medium
+F165,Enthiran,2010,S. Shankar,Director,high
+F165,Enthiran,2010,A. R. Rahman,Music director,high
+F165,Enthiran,2010,Aishwarya Rai Bachchan,Co-star / cast,medium
+F165,Enthiran,2010,Danny Denzongpa,Co-star / cast,medium
+F165,Enthiran,2010,Santhanam,Co-star / cast,medium
+F165,Enthiran,2010,Karunas,Co-star / cast,medium
+F166,Ra.One,2011,Anubhav Sinha,Director,high
+F166,Ra.One,2011,Vishal-Shekhar,Music director,high
+F166,Ra.One,2011,Shah Rukh Khan,Co-star / cast,medium
+F166,Ra.One,2011,Kareena Kapoor,Co-star / cast,medium
+F166,Ra.One,2011,Arjun Rampal,Co-star / cast,medium
+F167,Kochadaiiyaan,2014,Soundarya R. Ashwin,Director,high
+F167,Kochadaiiyaan,2014,A. R. Rahman,Music director,high
+F167,Kochadaiiyaan,2014,Deepika Padukone,Co-star / cast,medium
+F167,Kochadaiiyaan,2014,Sarathkumar,Co-star / cast,medium
+F167,Kochadaiiyaan,2014,Jackie Shroff,Co-star / cast,medium
+F167,Kochadaiiyaan,2014,Nassar,Co-star / cast,medium
+F167,Kochadaiiyaan,2014,Aadhi,Co-star / cast,medium
+F167,Kochadaiiyaan,2014,Shobana,Co-star / cast,medium
+F168,Lingaa,2014,K. S. Ravikumar,Director,high
+F168,Lingaa,2014,A. R. Rahman,Music director,high
+F168,Lingaa,2014,Sonakshi Sinha,Co-star / cast,medium
+F168,Lingaa,2014,Anushka Shetty,Co-star / cast,medium
+F168,Lingaa,2014,Santhanam,Co-star / cast,medium
+F168,Lingaa,2014,Jagapathi Babu,Co-star / cast,medium
+F169,Kabali,2016,Pa. Ranjith,Director,high
+F169,Kabali,2016,Santhosh Narayanan,Music director,high
+F169,Kabali,2016,Radhika Apte,Co-star / cast,medium
+F169,Kabali,2016,Dhansika,Co-star / cast,medium
+F169,Kabali,2016,Winston Chao,Co-star / cast,medium
+F169,Kabali,2016,Kalaiyarasan,Co-star / cast,medium
+F171,Kaala,2018,Pa. Ranjith,Director,high
+F171,Kaala,2018,Santhosh Narayanan,Music director,high
+F171,Kaala,2018,Nana Patekar,Co-star / cast,medium
+F171,Kaala,2018,Huma Qureshi,Co-star / cast,medium
+F171,Kaala,2018,Easwari Rao,Co-star / cast,medium
+F171,Kaala,2018,Samuthirakani,Co-star / cast,medium
+F171,Kaala,2018,Anjali Patil,Co-star / cast,medium
+F172,2.0,2018,S. Shankar,Director,high
+F172,2.0,2018,A. R. Rahman,Music director,high
+F172,2.0,2018,Akshay Kumar,Co-star / cast,medium
+F172,2.0,2018,Amy Jackson,Co-star / cast,medium
+F172,2.0,2018,Adil Hussain,Co-star / cast,medium
+F172,2.0,2018,Sudhanshu Pandey,Co-star / cast,medium
+F173,Petta,2019,Karthik Subbaraj,Director,high
+F173,Petta,2019,Anirudh Ravichander,Music director,high
+F173,Petta,2019,Vijay Sethupathi,Co-star / cast,medium
+F173,Petta,2019,Nawazuddin Siddiqui,Co-star / cast,medium
+F173,Petta,2019,Simran,Co-star / cast,medium
+F173,Petta,2019,Trisha,Co-star / cast,medium
+F173,Petta,2019,Sasikumar,Co-star / cast,medium
+F173,Petta,2019,Bobby Simha,Co-star / cast,medium
+F174,Darbar,2020,A. R. Murugadoss,Director,high
+F174,Darbar,2020,Anirudh Ravichander,Music director,high
+F174,Darbar,2020,Nayanthara,Co-star / cast,medium
+F174,Darbar,2020,Nivetha Thomas,Co-star / cast,medium
+F174,Darbar,2020,Suniel Shetty,Co-star / cast,medium
+F174,Darbar,2020,Prateik Babbar,Co-star / cast,medium
+F174,Darbar,2020,Yogi Babu,Co-star / cast,medium
+F175,Annaatthe,2021,Siva,Director,high
+F175,Annaatthe,2021,D. Imman,Music director,high
+F175,Annaatthe,2021,Nayanthara,Co-star / cast,medium
+F175,Annaatthe,2021,Keerthy Suresh,Co-star / cast,medium
+F175,Annaatthe,2021,Khushbu,Co-star / cast,medium
+F175,Annaatthe,2021,Meena,Co-star / cast,medium
+F175,Annaatthe,2021,Jagapathi Babu,Co-star / cast,medium
+F175,Annaatthe,2021,Prakash Raj,Co-star / cast,medium
+F175,Annaatthe,2021,Soori,Co-star / cast,medium
+F176,Jailer,2023,Nelson Dilipkumar,Director,high
+F176,Jailer,2023,Anirudh Ravichander,Music director,high
+F176,Jailer,2023,Ramya Krishnan,Co-star / cast,medium
+F176,Jailer,2023,Vinayakan,Co-star / cast,medium
+F176,Jailer,2023,Mohanlal (cameo),Co-star / cast,medium
+F176,Jailer,2023,Shiva Rajkumar (cameo),Co-star / cast,medium
+F176,Jailer,2023,Jackie Shroff,Co-star / cast,medium
+F176,Jailer,2023,Tamannaah,Co-star / cast,medium
+F176,Jailer,2023,Yogi Babu,Co-star / cast,medium
+F176,Jailer,2023,Vasanth Ravi,Co-star / cast,medium
+F177,Lal Salaam,2024,Aishwarya Rajinikanth,Director,high
+F177,Lal Salaam,2024,A. R. Rahman,Music director,high
+F177,Lal Salaam,2024,Vishnu Vishal,Co-star / cast,medium
+F177,Lal Salaam,2024,Vikranth,Co-star / cast,medium
+F177,Lal Salaam,2024,Jeevitha Rajasekhar,Co-star / cast,medium
+F177,Lal Salaam,2024,Kapil Dev (cameo),Co-star / cast,medium
+F178,Vettaiyan,2024,T. J. Gnanavel,Director,high
+F178,Vettaiyan,2024,Anirudh Ravichander,Music director,high
+F178,Vettaiyan,2024,Amitabh Bachchan,Co-star / cast,medium
+F178,Vettaiyan,2024,Fahadh Faasil,Co-star / cast,medium
+F178,Vettaiyan,2024,Rana Daggubati,Co-star / cast,medium
+F178,Vettaiyan,2024,Manju Warrier,Co-star / cast,medium
+F178,Vettaiyan,2024,Dushara Vijayan,Co-star / cast,medium
+F178,Vettaiyan,2024,Ritika Singh,Co-star / cast,medium
+F179,Coolie,2025,Lokesh Kanagaraj,Director,high
+F179,Coolie,2025,Anirudh Ravichander,Music director,high
+F179,Coolie,2025,Nagarjuna,Co-star / cast,medium
+F179,Coolie,2025,Soubin Shahir,Co-star / cast,medium
+F179,Coolie,2025,Sathyaraj,Co-star / cast,medium
+F179,Coolie,2025,Upendra,Co-star / cast,medium
+F179,Coolie,2025,Shruti Haasan,Co-star / cast,medium
+F179,Coolie,2025,Aamir Khan (cameo),Co-star / cast,medium
+F180,Jailer 2,2026,Nelson Dilipkumar,Director,high
+F180,Jailer 2,2026,Anirudh Ravichander,Music director,high
+F180,Jailer 2,2026,Mohanlal,Co-star / cast,medium
+F180,Jailer 2,2026,Vinayakan,Co-star / cast,medium
+F180,Jailer 2,2026,Vidya Balan,Co-star / cast,medium
+F180,Jailer 2,2026,Vijay Sethupathi (cameo),Co-star / cast,medium
+F180,Jailer 2,2026,Jatin Sarna,Co-star / cast,medium

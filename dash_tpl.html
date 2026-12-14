@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Rajinikanth Career Tribute Dashboard</title>
+<meta name="claude:search" content="Searchable dashboard of Rajinikanth’s 180 film productions, 1975 to 2026. Search by film, character name, occupation, director, music director or any co-star, and filter by language, career phase and occupation. Saffron, white and green design. Also known as a filmography explorer or career tribute database.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fffaf3;--card:#fff;--ink:#14142b;--mut:#5a5a78;--saf:#ff9933;--grn:#138808;--nav:#000080;--line:#e8dfd0;--hl:#ffe3b8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101024;--card:#1a1a38;--ink:#f1efe8;--mut:#a9a9c8;--nav:#aab4ff;--line:#33335a;--hl:#5a4217}}
+:root[data-theme=dark]{--bg:#101024;--card:#1a1a38;--ink:#f1efe8;--mut:#a9a9c8;--nav:#aab4ff;--line:#33335a;--hl:#5a4217}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.flag{height:12px;background:linear-gradient(var(--saf) 33%,#fff 33% 66%,var(--grn) 66%);border-bottom:1px solid var(--nav)}
+header,main{max-width:1060px;margin:0 auto;padding:14px 16px}h1{margin:4px 0;font-size:1.5rem;color:var(--nav)}.sub{color:var(--mut);font-size:.85rem;margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--saf);border-radius:8px;padding:8px 10px}.stat:nth-child(even){border-top-color:var(--grn)}.stat b{display:block;font-size:1.4rem;color:var(--nav)}.stat span{font-size:.75rem;color:var(--mut)}
+.bar{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+#q{width:100%;font-size:1rem;padding:12px 14px;border:2px solid var(--nav);border-radius:10px;background:var(--card);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.chip,select,.tab{font:inherit;font-size:.82rem;border:1px solid var(--nav);background:var(--card);color:var(--nav);border-radius:999px;padding:4px 11px;cursor:pointer}
+.chip[aria-pressed=true],.tab[aria-pressed=true]{background:var(--nav);color:#fff}select{border-radius:8px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}@media(max-width:700px){.charts{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;overflow-x:auto}.panel h3{margin:0 0 4px;font-size:.8rem;color:var(--mut);font-weight:600}
+.cat{display:flex;align-items:center;gap:6px;font-size:.75rem;cursor:pointer;margin:2px 0}.cat i{display:block;height:9px;background:var(--saf);border-radius:2px}.cat:nth-child(even) i{background:var(--grn)}
+.film{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--saf);border-radius:8px;padding:10px 12px;margin:8px 0}.film:nth-child(3n){border-left-color:var(--grn)}.film:nth-child(3n+2){border-left-color:var(--nav)}
+.film h4{margin:0;font-size:1.02rem}.film h4 small{color:var(--mut);font-weight:400}.meta{font-size:.8rem;color:var(--mut);margin:2px 0}
+.role{font-size:.85rem;margin:3px 0}.badge{font-size:.7rem;background:#fff1de;color:#7a4300;border-radius:4px;padding:1px 6px;margin-left:4px}.low{opacity:.7}
+.cast span{display:inline-block;font-size:.76rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 3px 0 0;cursor:pointer}.cast span:hover{background:var(--hl)}
+mark{background:var(--hl);color:inherit;border-radius:2px}table{width:100%;border-collapse:collapse;font-size:.82rem}th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line)}th{color:var(--nav);position:sticky;top:0;background:var(--card)}tr[data-q]{cursor:pointer}
+.empty{padding:30px;text-align:center;color:var(--mut)}footer{max-width:1060px;margin:0 auto;padding:14px 16px 30px;font-size:.75rem;color:var(--mut)}
+</style></head><body><div class="flag"></div>
+<header><h1>Rajinikanth Career Tribute <small style="font-size:.8rem;color:var(--mut)">dashboard v5 · data as of 14 Dec 2026</small></h1>
+<p class="sub">A living record of an active career. Search a film, a character, a job, a director, or any co-star.</p>
+<div class="stats" id="stats"></div></header>
+<main><div class="bar"><input id="q" type="search" placeholder="Try: police · Nayanthara · Ilaiyaraaja · Chitti · robot · Baashha" aria-label="Search">
+<div class="row" id="scope"></div>
+<div class="row"><select id="fl" aria-label="Language"></select><select id="fp" aria-label="Career phase"></select><select id="fc" aria-label="Occupation category"></select><span id="tabs"></span><span id="count" class="sub"></span></div></div>
+<div class="charts"><div class="panel"><h3>Productions per year (current results)</h3><div id="yr"></div></div><div class="panel"><h3>Occupation categories (click to filter)</h3><div id="cats"></div></div></div>
+<div id="out"></div></main>
+<footer>Enrichment (occupations, directors, co-stars) is recalled and flagged by confidence; <b>“not established”</b> means no occupation is recorded, not that none exists. See <i>data_quality.csv</i>. Box-office and release facts for 2026 come from news coverage and are trade estimates.</footer>
+<script>
+const D=__DATA__,$=s=>document.querySelector(s);
+const st={q:'',scope:'all',l:'',p:'',c:'',tab:'Films'},SC=[['all','Everything'],['film','Film title'],['char','Character'],['occ','Occupation'],['person','Actor / actress / crew']];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sel=(id,all,arr)=>{$(id).innerHTML=`<option value="">${all}</option>`+arr.map(a=>`<option>${esc(a)}</option>`).join('')};
+sel('#fl','All languages',[...new Set(D.films.map(f=>f.l))].sort());sel('#fp','All career phases',[...new Set(D.films.map(f=>f.ph))].sort());
+sel('#fc','All occupations',[...new Set(D.films.flatMap(f=>f.ch.map(c=>c[2])))].sort());
+$('#scope').innerHTML=SC.map(s=>`<button class="chip" data-s="${s[0]}" aria-pressed="${s[0]=='all'}">${s[1]}</button>`).join('');
+$('#tabs').innerHTML=['Films','Characters','People'].map(t=>`<button class="tab" data-t="${t}" aria-pressed="${t=='Films'}">${t}</button>`).join('');
+$('#stats').innerHTML=[[D.films.length,'productions'],[D.nch,'character records'],[D.people.length,'people linked'],[D.nocc,'occupations established'],['1975–2026','career span']].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+const hay=(f,s)=>{const ch=f.ch.map(c=>c[0]).join(' '),oc=f.ch.map(c=>c[1]+' '+c[2]).join(' '),pe=f.cast.map(c=>c[0]).join(' ')+' '+f.d+' '+f.m;
+ return(s=='film'?f.t+' '+f.alt+' '+f.y+' '+f.g:s=='char'?ch:s=='occ'?oc:s=='person'?pe:[f.t,f.alt,f.y,f.g,ch,oc,pe,f.l,f.ph].join(' ')).toLowerCase()};
+function run(){const tk=st.q.toLowerCase().split(/\s+/).filter(Boolean);
+ return D.films.filter(f=>(!st.l||f.l==st.l)&&(!st.p||f.ph==st.p)&&(!st.c||f.ch.some(c=>c[2]==st.c))&&tk.every(t=>hay(f,st.scope).includes(t)))}
+const hl=s=>{let r=esc(s);st.q.split(/\s+/).filter(t=>t.length>1).forEach(t=>{r=r.replace(new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>')});return r};
+function draw(){const R=run();$('#count').textContent=R.length+' of '+D.films.length+' productions';
+ const yc={};R.forEach(f=>yc[f.y]=(yc[f.y]||0)+1);const mx=Math.max(1,...Object.values(yc));let sv='<svg viewBox="0 0 520 90" width="100%" style="min-width:420px">';
+ for(let y=1975;y<=2026;y++){const v=yc[y]||0,h=v/mx*66;sv+=`<rect x="${(y-1975)*10}" y="${72-h}" width="8" height="${h}" fill="${y%2?'#ff9933':'#138808'}"><title>${y}: ${v}</title></rect>`}
+ sv+='<text x="0" y="86" font-size="9" fill="currentColor">1975</text><text x="248" y="86" font-size="9" fill="currentColor">2000</text><text x="494" y="86" font-size="9" fill="currentColor">2026</text></svg>';$('#yr').innerHTML=sv;
+ const cc={};R.forEach(f=>f.ch.forEach(c=>{if(c[2]!='Not established')cc[c[2]]=(cc[c[2]]||0)+1}));const cm=Math.max(1,...Object.values(cc));
+ $('#cats').innerHTML=Object.entries(cc).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="cat" data-c="${esc(k)}"><span style="width:130px">${esc(k)}</span><i style="width:${v/cm*120}px"></i>${v}</div>`).join('')||'<span class="sub">No established occupations in these results.</span>';
+ let h='';if(!R.length)h='<div class="empty">No matches. Try fewer words, or switch the search scope to Everything.</div>';
+ else if(st.tab=='Films')h=R.map(f=>`<div class="film"><h4>${hl(f.t)} <small>${f.y} · ${esc(f.lv)}</small></h4><div class="meta">${f.g?esc(f.g)+' · ':''}${f.d?'Dir. '+hl(f.d):'Director not recorded'}${f.m?' · Music '+hl(f.m):''} · ${esc(f.ph.slice(2))}</div>
+ ${f.ch.map(c=>`<div class="role ${c[3]=='not_established'?'low':''}">▸ <b>${hl(c[0])}</b> — ${hl(c[1])}<span class="badge">${esc(c[2])}</span></div>`).join('')}
+ <div class="cast">${f.cast.map(c=>`<span data-q="${esc(c[0])}" title="${esc(c[1])}">${hl(c[0])}</span>`).join('')}</div>${f.v?`<div class="meta">${esc(f.v)}</div>`:''}</div>`).join('');
+ else if(st.tab=='Characters'){const rows=R.flatMap(f=>f.ch.map(c=>[f,c]));h='<div class="panel"><table><tr><th>Character</th><th>Film</th><th>Year</th><th>Occupation</th><th>Category</th></tr>'+rows.map(([f,c])=>`<tr data-q="${esc(f.t)}"><td>${hl(c[0])}</td><td>${esc(f.t)}</td><td>${f.y}</td><td>${hl(c[1])}</td><td>${esc(c[2])}</td></tr>`).join('')+'</table></div>'}
+ else{const ids=new Set(R.map(f=>f.id)),tk=st.q.toLowerCase().split(/\s+/).filter(Boolean);const ps=D.people.map(p=>[p[0],p[1],p[2].filter(i=>ids.has(i))]).filter(p=>p[2].length&&(!tk.length||tk.every(t=>p[0].toLowerCase().includes(t))||st.scope!='person')).sort((a,b)=>b[2].length-a[2].length).slice(0,150);
+ h='<div class="panel"><table><tr><th>Person</th><th>Roles</th><th>Films in results</th></tr>'+ps.map(p=>`<tr data-q="${esc(p[0])}"><td>${hl(p[0])}</td><td>${esc(p[1])}</td><td>${p[2].length}</td></tr>`).join('')+'</table></div>'}
+ $('#out').innerHTML=h}
+$('#q').oninput=e=>{st.q=e.target.value;draw()};
+['l','p','c'].forEach(k=>$('#f'+k).onchange=e=>{st[k]=e.target.value;draw()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-s],[data-t],[data-q],[data-c]');if(!a)return;
+ if(a.dataset.s){st.scope=a.dataset.s;document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b==a))}
+ else if(a.dataset.t){st.tab=a.dataset.t;document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b==a))}
+ else if(a.dataset.c){st.c=a.dataset.c;$('#fc').value=st.c}
+ else{st.q=a.dataset.q;$('#q').value=st.q;st.scope='all';document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s=='all'));window.scrollTo({top:0})}
+ draw()});
+draw();
+</script></body></html>
